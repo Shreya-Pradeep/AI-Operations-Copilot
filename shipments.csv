@@ -1,0 +1,601 @@
+shipment_id,order_date,hub,route,carrier,distance_km,weather_condition,traffic_level,warehouse_condition,promised_delivery_days,actual_delay_days,delivery_status,customer_rating
+SHP10001,2026-10-09,Bengaluru,BLR-Electronic-City,Carrier C,101,Clear,Low,Normal,3,0.2,On Time,4.4
+SHP10002,2026-10-22,Hyderabad,HYD-Secunderabad,Carrier A,212,Clear,Low,Normal,4,0.0,On Time,4.4
+SHP10003,2026-09-29,Kochi,Kochi-Thrissur,Carrier B,374,Clear,Low,Staff Shortage,2,11.0,Delayed,1.0
+SHP10004,2026-09-15,Kochi,Kochi-Aluva,Carrier A,392,Clear,Moderate,Normal,2,4.5,Delayed,3.5
+SHP10005,2026-10-13,Kochi,Kochi-Aluva,Carrier B,426,Rain,Moderate,Normal,4,3.0,On Time,4.0
+SHP10006,2026-09-08,Kochi,Kochi-Aluva,Carrier B,415,Rain,High,Normal,2,14.1,Delayed,1.0
+SHP10007,2026-09-21,Hyderabad,HYD-Gachibowli,Carrier A,141,Clear,Moderate,Staff Shortage,4,7.9,Delayed,1.8
+SHP10008,2026-10-09,Hyderabad,HYD-Gachibowli,Carrier A,371,Clear,Moderate,Sorting Backlog,4,11.2,Delayed,1.1
+SHP10009,2026-10-28,Bengaluru,BLR-Electronic-City,Carrier C,404,Clear,Low,Normal,3,6.5,Delayed,2.8
+SHP10010,2026-09-19,Kochi,Kochi-Thrissur,Carrier A,188,Clear,Low,Sorting Backlog,3,7.8,Delayed,1.5
+SHP10011,2026-09-23,Chennai,Chennai-Central,Carrier B,80,Clear,Moderate,Normal,3,7.1,Delayed,2.5
+SHP10012,2026-09-11,Bengaluru,BLR-Yelahanka,Carrier A,291,Clear,Low,Normal,3,1.9,On Time,4.1
+SHP10013,2026-09-11,Kochi,Kochi-Aluva,Carrier C,379,Clear,Moderate,Normal,2,3.9,On Time,2.7
+SHP10014,2026-09-24,Bengaluru,BLR-Electronic-City,Carrier A,146,Clear,Moderate,Normal,1,4.0,On Time,3.6
+SHP10015,2026-10-23,Bengaluru,BLR-Whitefield,Carrier B,241,Clear,Moderate,Normal,2,5.0,Delayed,2.9
+SHP10016,2026-10-06,Chennai,Chennai-Tambaram,Carrier A,29,Clear,Low,Normal,3,2.7,On Time,2.8
+SHP10017,2026-10-10,Chennai,Chennai-Central,Carrier C,294,Clear,Moderate,Normal,1,3.2,On Time,3.3
+SHP10018,2026-09-24,Kochi,Kochi-Aluva,Carrier A,71,Clear,Moderate,Sorting Backlog,1,9.2,Delayed,1.4
+SHP10019,2026-09-03,Bengaluru,BLR-Electronic-City,Carrier C,254,Clear,Low,Staff Shortage,1,11.8,Delayed,1.0
+SHP10020,2026-09-22,Chennai,Chennai-Central,Carrier B,412,Rain,Moderate,Staff Shortage,3,10.5,Delayed,1.5
+SHP10021,2026-10-23,Chennai,Chennai-Central,Carrier A,122,Clear,Moderate,Sorting Backlog,4,12.0,Delayed,1.0
+SHP10022,2026-09-02,Hyderabad,HYD-Gachibowli,Carrier C,77,Heavy Rain,High,Normal,4,16.2,Delayed,1.0
+SHP10023,2026-09-24,Chennai,Chennai-Tambaram,Carrier A,286,Clear,Low,Normal,2,7.9,Delayed,1.6
+SHP10024,2026-10-14,Kochi,Kochi-Aluva,Carrier C,408,Rain,High,Normal,3,10.8,Delayed,1.0
+SHP10025,2026-09-30,Kochi,Kochi-Thrissur,Carrier C,364,Clear,Moderate,Normal,3,7.6,Delayed,1.8
+SHP10026,2026-10-08,Chennai,Chennai-Central,Carrier C,14,Rain,Moderate,Normal,2,8.4,Delayed,1.4
+SHP10027,2026-09-02,Kochi,Kochi-Aluva,Carrier A,215,Rain,Low,Normal,2,3.9,On Time,1.4
+SHP10028,2026-10-30,Chennai,Chennai-Tambaram,Carrier C,327,Clear,Moderate,Normal,1,9.0,Delayed,2.3
+SHP10029,2026-09-21,Coimbatore,CBE-City,Carrier A,156,Clear,Low,Normal,4,0.0,On Time,4.6
+SHP10030,2026-10-03,Chennai,Chennai-Ambattur,Carrier C,9,Clear,Moderate,Normal,2,0.0,On Time,4.5
+SHP10031,2026-09-12,Bengaluru,BLR-Whitefield,Carrier B,199,Clear,Low,Normal,2,4.0,On Time,3.4
+SHP10032,2026-10-28,Chennai,Chennai-Ambattur,Carrier C,446,Clear,High,Normal,3,4.4,Delayed,3.0
+SHP10033,2026-09-22,Bengaluru,BLR-Electronic-City,Carrier B,287,Clear,Moderate,Normal,2,2.0,On Time,3.7
+SHP10034,2026-10-14,Chennai,Chennai-Ambattur,Carrier B,117,Clear,Moderate,Normal,2,2.2,On Time,3.3
+SHP10035,2026-09-25,Coimbatore,CBE-Pollachi,Carrier A,275,Clear,Low,Normal,3,0.0,On Time,3.7
+SHP10036,2026-10-19,Bengaluru,BLR-Whitefield,Carrier C,167,Rain,Low,Staff Shortage,1,10.9,Delayed,1.0
+SHP10037,2026-09-27,Coimbatore,CBE-City,Carrier A,109,Clear,Moderate,Normal,3,5.9,Delayed,2.0
+SHP10038,2026-10-29,Coimbatore,CBE-City,Carrier B,185,Heavy Rain,Moderate,Normal,2,11.2,Delayed,1.0
+SHP10039,2026-10-12,Kochi,Kochi-Thrissur,Carrier C,48,Clear,Low,Staff Shortage,3,2.2,On Time,4.2
+SHP10040,2026-09-28,Kochi,Kochi-Aluva,Carrier B,286,Clear,Moderate,Normal,3,7.5,Delayed,1.5
+SHP10041,2026-10-30,Kochi,Kochi-City,Carrier A,179,Clear,High,Normal,2,2.5,On Time,2.4
+SHP10042,2026-09-16,Kochi,Kochi-City,Carrier B,166,Clear,Moderate,Normal,2,4.1,Delayed,3.2
+SHP10043,2026-09-15,Kochi,Kochi-Aluva,Carrier A,355,Rain,Moderate,Normal,3,3.3,On Time,3.2
+SHP10044,2026-10-17,Chennai,Chennai-Central,Carrier B,438,Clear,High,Normal,3,8.5,Delayed,1.4
+SHP10045,2026-10-21,Kochi,Kochi-Aluva,Carrier A,344,Rain,Low,Normal,3,4.5,Delayed,3.5
+SHP10046,2026-10-14,Bengaluru,BLR-Electronic-City,Carrier A,144,Clear,Moderate,Staff Shortage,3,7.1,Delayed,2.2
+SHP10047,2026-10-25,Hyderabad,HYD-Secunderabad,Carrier A,136,Clear,High,Normal,2,6.7,Delayed,1.8
+SHP10048,2026-10-22,Kochi,Kochi-Aluva,Carrier B,91,Clear,Low,Normal,2,0.5,On Time,3.8
+SHP10049,2026-10-27,Hyderabad,HYD-Secunderabad,Carrier A,180,Clear,Moderate,Normal,4,1.9,On Time,3.8
+SHP10050,2026-09-03,Bengaluru,BLR-Yelahanka,Carrier A,187,Clear,Moderate,Normal,2,0.0,On Time,4.1
+SHP10051,2026-10-07,Kochi,Kochi-City,Carrier C,372,Clear,Moderate,Normal,1,10.3,Delayed,1.0
+SHP10052,2026-10-21,Hyderabad,HYD-Kukatpally,Carrier A,133,Clear,Moderate,Normal,2,5.5,Delayed,3.2
+SHP10053,2026-09-07,Chennai,Chennai-Central,Carrier B,250,Clear,High,Staff Shortage,1,5.4,Delayed,2.0
+SHP10054,2026-09-21,Coimbatore,CBE-Mettupalayam,Carrier C,93,Clear,High,Normal,2,9.3,Delayed,1.4
+SHP10055,2026-09-09,Hyderabad,HYD-Secunderabad,Carrier C,70,Clear,Low,Normal,4,1.0,On Time,4.7
+SHP10056,2026-10-09,Hyderabad,HYD-Gachibowli,Carrier B,162,Clear,High,Normal,2,3.9,On Time,3.2
+SHP10057,2026-09-18,Bengaluru,BLR-Whitefield,Carrier B,391,Clear,Low,Normal,2,0.0,On Time,5.0
+SHP10058,2026-09-04,Kochi,Kochi-Thrissur,Carrier C,382,Clear,Moderate,Normal,4,7.9,Delayed,1.7
+SHP10059,2026-09-25,Hyderabad,HYD-Kukatpally,Carrier B,153,Clear,Moderate,Normal,4,1.3,On Time,4.2
+SHP10060,2026-10-30,Hyderabad,HYD-Gachibowli,Carrier C,344,Clear,Moderate,Normal,2,8.0,Delayed,2.0
+SHP10061,2026-09-14,Coimbatore,CBE-Mettupalayam,Carrier A,437,Clear,Moderate,Normal,2,4.0,On Time,2.9
+SHP10062,2026-10-20,Bengaluru,BLR-Yelahanka,Carrier C,120,Clear,High,Staff Shortage,3,12.2,Delayed,1.3
+SHP10063,2026-10-28,Bengaluru,BLR-Yelahanka,Carrier B,218,Rain,Moderate,Normal,3,7.6,Delayed,2.2
+SHP10064,2026-09-09,Hyderabad,HYD-Secunderabad,Carrier B,376,Clear,Moderate,Staff Shortage,3,9.1,Delayed,2.1
+SHP10065,2026-09-26,Bengaluru,BLR-Electronic-City,Carrier A,298,Clear,Low,Normal,4,0.6,On Time,4.9
+SHP10066,2026-10-23,Coimbatore,CBE-Mettupalayam,Carrier B,257,Clear,High,Normal,3,5.2,Delayed,2.9
+SHP10067,2026-09-02,Hyderabad,HYD-Kukatpally,Carrier A,147,Clear,High,Normal,2,2.5,On Time,4.4
+SHP10068,2026-09-20,Bengaluru,BLR-Electronic-City,Carrier C,254,Clear,High,Normal,3,7.6,Delayed,2.0
+SHP10069,2026-09-28,Hyderabad,HYD-Secunderabad,Carrier C,370,Clear,Low,Normal,2,7.9,Delayed,1.5
+SHP10070,2026-10-17,Hyderabad,HYD-Gachibowli,Carrier A,440,Rain,Low,Normal,3,7.7,Delayed,1.9
+SHP10071,2026-10-30,Kochi,Kochi-City,Carrier C,306,Clear,Low,Normal,3,5.0,Delayed,2.3
+SHP10072,2026-09-07,Coimbatore,CBE-Pollachi,Carrier C,29,Clear,Low,Normal,1,0.0,On Time,3.5
+SHP10073,2026-10-14,Chennai,Chennai-Ambattur,Carrier B,281,Clear,Moderate,Normal,2,3.0,On Time,3.1
+SHP10074,2026-09-08,Hyderabad,HYD-Kukatpally,Carrier A,381,Clear,High,Sorting Backlog,2,8.4,Delayed,1.7
+SHP10075,2026-10-17,Bengaluru,BLR-Yelahanka,Carrier A,382,Clear,Moderate,Normal,2,5.4,Delayed,3.2
+SHP10076,2026-10-05,Coimbatore,CBE-Mettupalayam,Carrier A,393,Clear,Low,Normal,3,7.3,Delayed,1.6
+SHP10077,2026-09-14,Bengaluru,BLR-Whitefield,Carrier A,74,Clear,Low,Normal,2,0.0,On Time,5.0
+SHP10078,2026-09-17,Kochi,Kochi-Aluva,Carrier C,117,Heavy Rain,Low,Sorting Backlog,3,12.8,Delayed,1.0
+SHP10079,2026-10-06,Coimbatore,CBE-Mettupalayam,Carrier A,367,Clear,Low,Staff Shortage,1,11.2,Delayed,1.0
+SHP10080,2026-10-20,Kochi,Kochi-City,Carrier C,116,Clear,Low,Normal,3,3.9,On Time,4.0
+SHP10081,2026-10-10,Bengaluru,BLR-Yelahanka,Carrier A,368,Clear,Low,Normal,3,4.8,Delayed,2.9
+SHP10082,2026-09-04,Coimbatore,CBE-Pollachi,Carrier B,307,Clear,High,Normal,3,5.0,Delayed,2.8
+SHP10083,2026-09-02,Coimbatore,CBE-City,Carrier C,95,Clear,High,Normal,2,4.6,Delayed,3.1
+SHP10084,2026-09-06,Chennai,Chennai-Tambaram,Carrier C,22,Clear,Moderate,Normal,4,4.3,Delayed,2.5
+SHP10085,2026-10-24,Chennai,Chennai-Tambaram,Carrier A,153,Rain,Moderate,Staff Shortage,2,8.6,Delayed,1.4
+SHP10086,2026-10-12,Bengaluru,BLR-Whitefield,Carrier B,231,Rain,High,Normal,1,7.5,Delayed,2.0
+SHP10087,2026-09-04,Bengaluru,BLR-Whitefield,Carrier A,218,Clear,Low,Normal,2,4.3,Delayed,3.7
+SHP10088,2026-10-24,Bengaluru,BLR-Whitefield,Carrier A,364,Rain,Low,Sorting Backlog,1,14.9,Delayed,1.0
+SHP10089,2026-09-29,Chennai,Chennai-Central,Carrier A,155,Clear,High,Normal,4,7.6,Delayed,2.8
+SHP10090,2026-09-18,Hyderabad,HYD-Gachibowli,Carrier B,196,Clear,Low,Normal,2,0.0,On Time,4.5
+SHP10091,2026-09-26,Hyderabad,HYD-Gachibowli,Carrier A,44,Clear,Moderate,Normal,3,5.5,Delayed,2.1
+SHP10092,2026-10-14,Hyderabad,HYD-Gachibowli,Carrier B,246,Heavy Rain,Moderate,Sorting Backlog,3,14.1,Delayed,1.0
+SHP10093,2026-10-04,Kochi,Kochi-Thrissur,Carrier A,142,Clear,Moderate,Normal,2,7.6,Delayed,2.1
+SHP10094,2026-09-10,Chennai,Chennai-Tambaram,Carrier B,349,Clear,Moderate,Sorting Backlog,3,6.0,Delayed,1.8
+SHP10095,2026-10-06,Kochi,Kochi-City,Carrier B,184,Clear,Moderate,Staff Shortage,1,3.3,On Time,3.2
+SHP10096,2026-09-14,Chennai,Chennai-Ambattur,Carrier B,204,Clear,Low,Normal,2,2.6,On Time,3.6
+SHP10097,2026-10-01,Bengaluru,BLR-Yelahanka,Carrier C,207,Clear,Low,Normal,1,0.8,On Time,4.9
+SHP10098,2026-10-18,Coimbatore,CBE-Mettupalayam,Carrier B,65,Clear,Moderate,Staff Shortage,4,9.5,Delayed,1.8
+SHP10099,2026-09-15,Bengaluru,BLR-Electronic-City,Carrier C,196,Clear,Moderate,Normal,4,5.8,Delayed,2.2
+SHP10100,2026-09-08,Kochi,Kochi-City,Carrier A,9,Clear,Low,Sorting Backlog,2,8.4,Delayed,1.6
+SHP10101,2026-09-14,Kochi,Kochi-Thrissur,Carrier B,382,Clear,High,Sorting Backlog,2,10.3,Delayed,1.0
+SHP10102,2026-09-23,Hyderabad,HYD-Secunderabad,Carrier A,241,Rain,Moderate,Normal,3,4.0,On Time,2.2
+SHP10103,2026-10-30,Chennai,Chennai-Tambaram,Carrier A,185,Clear,High,Normal,2,8.3,Delayed,1.1
+SHP10104,2026-10-27,Kochi,Kochi-Aluva,Carrier B,315,Clear,High,Sorting Backlog,4,8.3,Delayed,2.3
+SHP10105,2026-10-10,Kochi,Kochi-Thrissur,Carrier C,41,Rain,Moderate,Normal,2,4.7,Delayed,3.3
+SHP10106,2026-09-21,Hyderabad,HYD-Gachibowli,Carrier A,60,Clear,Moderate,Normal,2,6.0,Delayed,2.7
+SHP10107,2026-09-16,Kochi,Kochi-Thrissur,Carrier B,447,Clear,High,Normal,3,5.7,Delayed,1.9
+SHP10108,2026-10-15,Hyderabad,HYD-Kukatpally,Carrier B,241,Heavy Rain,Low,Normal,2,5.8,Delayed,2.2
+SHP10109,2026-09-18,Hyderabad,HYD-Gachibowli,Carrier A,362,Clear,Moderate,Sorting Backlog,4,15.7,Delayed,1.0
+SHP10110,2026-10-17,Kochi,Kochi-City,Carrier A,353,Clear,Low,Staff Shortage,4,11.4,Delayed,1.0
+SHP10111,2026-10-23,Kochi,Kochi-City,Carrier A,201,Clear,Moderate,Normal,1,1.7,On Time,3.9
+SHP10112,2026-09-24,Coimbatore,CBE-Pollachi,Carrier A,77,Clear,Moderate,Normal,1,7.0,Delayed,1.6
+SHP10113,2026-09-26,Bengaluru,BLR-Whitefield,Carrier A,63,Clear,High,Normal,4,5.7,Delayed,2.8
+SHP10114,2026-09-25,Bengaluru,BLR-Yelahanka,Carrier A,244,Clear,High,Staff Shortage,4,11.2,Delayed,1.0
+SHP10115,2026-10-30,Hyderabad,HYD-Gachibowli,Carrier A,6,Clear,Low,Normal,1,2.4,On Time,3.4
+SHP10116,2026-10-30,Coimbatore,CBE-Mettupalayam,Carrier B,364,Clear,Low,Normal,3,3.0,On Time,3.7
+SHP10117,2026-10-30,Coimbatore,CBE-Pollachi,Carrier B,192,Heavy Rain,Moderate,Normal,2,10.1,Delayed,1.6
+SHP10118,2026-10-15,Hyderabad,HYD-Kukatpally,Carrier C,311,Rain,Moderate,Normal,2,4.8,Delayed,3.6
+SHP10119,2026-10-11,Bengaluru,BLR-Yelahanka,Carrier A,34,Clear,Low,Sorting Backlog,3,6.4,Delayed,2.6
+SHP10120,2026-09-29,Kochi,Kochi-City,Carrier B,271,Clear,Moderate,Normal,2,4.6,Delayed,3.2
+SHP10121,2026-09-15,Hyderabad,HYD-Gachibowli,Carrier C,112,Rain,Moderate,Normal,4,9.7,Delayed,1.1
+SHP10122,2026-10-15,Chennai,Chennai-Ambattur,Carrier B,336,Clear,High,Normal,2,6.9,Delayed,2.7
+SHP10123,2026-09-01,Bengaluru,BLR-Whitefield,Carrier A,427,Clear,Low,Sorting Backlog,3,8.8,Delayed,1.0
+SHP10124,2026-09-25,Coimbatore,CBE-Pollachi,Carrier B,94,Heavy Rain,Moderate,Normal,2,11.0,Delayed,1.2
+SHP10125,2026-09-07,Kochi,Kochi-Aluva,Carrier A,209,Clear,Moderate,Normal,2,2.4,On Time,3.6
+SHP10126,2026-09-09,Chennai,Chennai-Central,Carrier A,383,Clear,High,Normal,3,3.4,On Time,4.2
+SHP10127,2026-09-24,Kochi,Kochi-Aluva,Carrier B,449,Heavy Rain,Moderate,Staff Shortage,2,15.7,Delayed,1.0
+SHP10128,2026-09-01,Bengaluru,BLR-Whitefield,Carrier B,385,Clear,Moderate,Normal,2,11.7,Delayed,1.0
+SHP10129,2026-10-14,Kochi,Kochi-Thrissur,Carrier A,442,Clear,Low,Normal,2,6.1,Delayed,2.3
+SHP10130,2026-09-08,Kochi,Kochi-Thrissur,Carrier C,224,Clear,High,Normal,1,5.2,Delayed,3.0
+SHP10131,2026-09-24,Kochi,Kochi-Aluva,Carrier B,382,Rain,Moderate,Normal,3,6.9,Delayed,2.4
+SHP10132,2026-09-11,Chennai,Chennai-Central,Carrier B,98,Rain,Low,Normal,2,2.0,On Time,3.7
+SHP10133,2026-10-21,Hyderabad,HYD-Gachibowli,Carrier C,107,Rain,Moderate,Staff Shortage,2,12.3,Delayed,1.0
+SHP10134,2026-09-17,Chennai,Chennai-Tambaram,Carrier B,227,Clear,Low,Normal,2,5.1,Delayed,3.3
+SHP10135,2026-09-08,Coimbatore,CBE-Mettupalayam,Carrier C,190,Rain,Low,Normal,2,4.4,Delayed,2.4
+SHP10136,2026-10-05,Bengaluru,BLR-Electronic-City,Carrier B,188,Rain,High,Normal,1,6.9,Delayed,2.5
+SHP10137,2026-10-05,Bengaluru,BLR-Yelahanka,Carrier A,166,Clear,Moderate,Normal,2,2.7,On Time,3.9
+SHP10138,2026-10-03,Hyderabad,HYD-Gachibowli,Carrier C,251,Heavy Rain,Moderate,Normal,2,10.8,Delayed,1.4
+SHP10139,2026-10-29,Kochi,Kochi-Thrissur,Carrier B,35,Rain,Low,Staff Shortage,3,8.6,Delayed,1.2
+SHP10140,2026-09-05,Coimbatore,CBE-Pollachi,Carrier C,56,Clear,High,Normal,3,10.4,Delayed,1.0
+SHP10141,2026-10-12,Kochi,Kochi-City,Carrier C,349,Clear,Low,Normal,2,0.9,On Time,4.4
+SHP10142,2026-10-09,Coimbatore,CBE-Pollachi,Carrier C,80,Clear,Moderate,Staff Shortage,1,7.4,Delayed,2.4
+SHP10143,2026-10-28,Kochi,Kochi-Aluva,Carrier B,389,Clear,High,Normal,2,1.5,On Time,4.3
+SHP10144,2026-10-11,Coimbatore,CBE-Mettupalayam,Carrier C,443,Clear,High,Normal,1,6.0,Delayed,1.9
+SHP10145,2026-09-28,Chennai,Chennai-Tambaram,Carrier B,282,Clear,Moderate,Normal,1,2.0,On Time,4.0
+SHP10146,2026-09-07,Coimbatore,CBE-Mettupalayam,Carrier A,44,Rain,Moderate,Sorting Backlog,2,9.3,Delayed,2.3
+SHP10147,2026-09-09,Kochi,Kochi-City,Carrier C,105,Heavy Rain,High,Normal,2,13.0,Delayed,1.0
+SHP10148,2026-09-08,Chennai,Chennai-Ambattur,Carrier A,115,Rain,Moderate,Normal,2,4.4,Delayed,3.9
+SHP10149,2026-09-12,Coimbatore,CBE-City,Carrier B,389,Clear,Moderate,Sorting Backlog,1,10.9,Delayed,1.3
+SHP10150,2026-10-04,Chennai,Chennai-Ambattur,Carrier C,325,Clear,Moderate,Normal,1,3.4,On Time,4.1
+SHP10151,2026-10-03,Chennai,Chennai-Tambaram,Carrier B,253,Clear,Low,Normal,1,1.5,On Time,4.2
+SHP10152,2026-10-18,Hyderabad,HYD-Kukatpally,Carrier B,195,Clear,Low,Normal,1,2.0,On Time,4.2
+SHP10153,2026-10-25,Bengaluru,BLR-Yelahanka,Carrier B,186,Rain,Moderate,Normal,2,3.2,On Time,3.6
+SHP10154,2026-09-23,Chennai,Chennai-Central,Carrier B,430,Rain,Low,Normal,2,4.4,Delayed,3.1
+SHP10155,2026-09-24,Chennai,Chennai-Tambaram,Carrier C,409,Clear,Low,Normal,1,6.1,Delayed,2.8
+SHP10156,2026-10-07,Coimbatore,CBE-Mettupalayam,Carrier A,339,Rain,High,Normal,2,11.3,Delayed,1.0
+SHP10157,2026-10-05,Kochi,Kochi-Aluva,Carrier A,213,Rain,Moderate,Staff Shortage,2,8.3,Delayed,2.6
+SHP10158,2026-10-14,Bengaluru,BLR-Yelahanka,Carrier A,26,Clear,Moderate,Staff Shortage,2,4.5,Delayed,2.6
+SHP10159,2026-10-10,Coimbatore,CBE-Mettupalayam,Carrier B,170,Rain,Moderate,Normal,1,5.8,Delayed,3.0
+SHP10160,2026-09-22,Coimbatore,CBE-Pollachi,Carrier B,103,Clear,Moderate,Normal,2,3.0,On Time,4.2
+SHP10161,2026-09-27,Bengaluru,BLR-Yelahanka,Carrier C,212,Clear,Low,Normal,3,3.0,On Time,3.5
+SHP10162,2026-10-05,Chennai,Chennai-Tambaram,Carrier A,12,Clear,Moderate,Normal,2,0.0,On Time,4.0
+SHP10163,2026-09-01,Bengaluru,BLR-Yelahanka,Carrier B,194,Clear,Low,Sorting Backlog,1,10.3,Delayed,1.6
+SHP10164,2026-10-05,Kochi,Kochi-City,Carrier A,179,Clear,Moderate,Staff Shortage,4,9.3,Delayed,1.4
+SHP10165,2026-10-07,Bengaluru,BLR-Electronic-City,Carrier A,277,Clear,High,Normal,2,6.5,Delayed,2.7
+SHP10166,2026-10-17,Bengaluru,BLR-Yelahanka,Carrier B,21,Clear,Moderate,Sorting Backlog,2,7.6,Delayed,1.9
+SHP10167,2026-09-14,Chennai,Chennai-Ambattur,Carrier A,94,Clear,Moderate,Normal,3,1.5,On Time,4.9
+SHP10168,2026-09-03,Kochi,Kochi-City,Carrier A,145,Clear,Moderate,Normal,3,5.7,Delayed,1.5
+SHP10169,2026-09-01,Coimbatore,CBE-Pollachi,Carrier A,149,Clear,Low,Normal,2,2.3,On Time,4.0
+SHP10170,2026-09-05,Coimbatore,CBE-Mettupalayam,Carrier A,170,Clear,Moderate,Sorting Backlog,2,9.2,Delayed,2.1
+SHP10171,2026-09-26,Hyderabad,HYD-Gachibowli,Carrier B,341,Clear,Low,Normal,2,3.4,On Time,3.5
+SHP10172,2026-10-25,Chennai,Chennai-Ambattur,Carrier A,82,Clear,Low,Normal,1,4.9,Delayed,3.0
+SHP10173,2026-09-14,Bengaluru,BLR-Electronic-City,Carrier B,433,Clear,Low,Staff Shortage,2,6.4,Delayed,2.1
+SHP10174,2026-10-09,Hyderabad,HYD-Kukatpally,Carrier C,266,Clear,Moderate,Normal,1,1.0,On Time,4.3
+SHP10175,2026-09-27,Chennai,Chennai-Ambattur,Carrier B,167,Clear,Moderate,Normal,2,0.0,On Time,3.8
+SHP10176,2026-09-09,Kochi,Kochi-Thrissur,Carrier C,370,Rain,Low,Normal,4,3.9,On Time,2.9
+SHP10177,2026-09-15,Coimbatore,CBE-Mettupalayam,Carrier B,18,Clear,Moderate,Normal,4,3.4,On Time,3.0
+SHP10178,2026-09-15,Hyderabad,HYD-Gachibowli,Carrier B,243,Clear,Moderate,Normal,2,1.8,On Time,4.3
+SHP10179,2026-09-26,Coimbatore,CBE-City,Carrier C,76,Heavy Rain,Low,Normal,3,8.9,Delayed,1.2
+SHP10180,2026-10-12,Hyderabad,HYD-Secunderabad,Carrier A,449,Rain,High,Normal,2,11.4,Delayed,1.0
+SHP10181,2026-10-30,Chennai,Chennai-Central,Carrier C,147,Rain,Moderate,Staff Shortage,3,9.9,Delayed,1.0
+SHP10182,2026-09-13,Bengaluru,BLR-Whitefield,Carrier A,314,Rain,Moderate,Normal,2,3.7,On Time,2.9
+SHP10183,2026-10-21,Coimbatore,CBE-Pollachi,Carrier B,287,Clear,Moderate,Normal,1,2.0,On Time,4.0
+SHP10184,2026-10-02,Hyderabad,HYD-Gachibowli,Carrier A,273,Clear,Low,Normal,1,1.0,On Time,4.4
+SHP10185,2026-10-09,Kochi,Kochi-City,Carrier B,245,Clear,Moderate,Normal,2,7.7,Delayed,2.3
+SHP10186,2026-10-19,Kochi,Kochi-Aluva,Carrier B,419,Clear,Moderate,Normal,2,2.8,On Time,3.9
+SHP10187,2026-10-22,Bengaluru,BLR-Electronic-City,Carrier B,249,Clear,High,Normal,3,5.0,Delayed,3.1
+SHP10188,2026-10-02,Hyderabad,HYD-Secunderabad,Carrier A,167,Clear,Low,Normal,3,5.8,Delayed,2.4
+SHP10189,2026-09-04,Coimbatore,CBE-Mettupalayam,Carrier A,64,Clear,Moderate,Normal,2,0.9,On Time,4.1
+SHP10190,2026-09-30,Kochi,Kochi-Thrissur,Carrier A,10,Rain,Moderate,Normal,2,2.1,On Time,3.4
+SHP10191,2026-10-07,Chennai,Chennai-Tambaram,Carrier A,201,Rain,Low,Normal,1,2.9,On Time,3.1
+SHP10192,2026-09-23,Bengaluru,BLR-Electronic-City,Carrier C,62,Clear,Moderate,Normal,4,7.1,Delayed,2.2
+SHP10193,2026-10-09,Coimbatore,CBE-Pollachi,Carrier A,309,Rain,Moderate,Normal,4,6.2,Delayed,2.1
+SHP10194,2026-10-15,Hyderabad,HYD-Kukatpally,Carrier C,411,Clear,High,Normal,4,6.3,Delayed,3.1
+SHP10195,2026-09-15,Hyderabad,HYD-Kukatpally,Carrier C,221,Rain,Moderate,Normal,3,9.4,Delayed,1.3
+SHP10196,2026-10-13,Bengaluru,BLR-Whitefield,Carrier A,422,Clear,High,Normal,1,2.7,On Time,4.4
+SHP10197,2026-09-29,Bengaluru,BLR-Whitefield,Carrier B,30,Heavy Rain,High,Staff Shortage,1,12.9,Delayed,1.0
+SHP10198,2026-10-06,Bengaluru,BLR-Electronic-City,Carrier A,307,Clear,High,Normal,2,4.9,Delayed,2.5
+SHP10199,2026-09-13,Kochi,Kochi-Thrissur,Carrier A,9,Clear,Low,Normal,4,2.7,On Time,3.6
+SHP10200,2026-10-02,Hyderabad,HYD-Kukatpally,Carrier A,24,Clear,Moderate,Staff Shortage,1,8.4,Delayed,1.0
+SHP10201,2026-09-07,Hyderabad,HYD-Kukatpally,Carrier B,394,Clear,Moderate,Normal,1,3.1,On Time,3.6
+SHP10202,2026-10-29,Coimbatore,CBE-Pollachi,Carrier B,202,Clear,High,Normal,3,1.4,On Time,3.8
+SHP10203,2026-10-21,Coimbatore,CBE-City,Carrier B,63,Clear,Moderate,Normal,1,0.0,On Time,4.0
+SHP10204,2026-09-22,Chennai,Chennai-Tambaram,Carrier B,246,Clear,Low,Normal,2,0.0,On Time,5.0
+SHP10205,2026-09-28,Hyderabad,HYD-Gachibowli,Carrier A,150,Clear,Moderate,Sorting Backlog,3,8.1,Delayed,2.3
+SHP10206,2026-09-02,Coimbatore,CBE-City,Carrier B,392,Clear,Moderate,Normal,2,6.1,Delayed,3.0
+SHP10207,2026-10-12,Hyderabad,HYD-Secunderabad,Carrier B,277,Rain,High,Sorting Backlog,1,10.3,Delayed,1.4
+SHP10208,2026-10-15,Kochi,Kochi-City,Carrier A,253,Clear,High,Normal,3,2.6,On Time,3.1
+SHP10209,2026-10-27,Bengaluru,BLR-Whitefield,Carrier A,18,Clear,Moderate,Normal,3,1.8,On Time,3.8
+SHP10210,2026-10-23,Kochi,Kochi-Thrissur,Carrier B,17,Clear,Low,Normal,4,0.9,On Time,4.1
+SHP10211,2026-09-06,Coimbatore,CBE-City,Carrier A,395,Rain,Moderate,Normal,2,5.5,Delayed,1.8
+SHP10212,2026-09-28,Chennai,Chennai-Tambaram,Carrier B,388,Clear,Low,Normal,1,5.6,Delayed,2.4
+SHP10213,2026-09-28,Kochi,Kochi-Aluva,Carrier A,48,Heavy Rain,Low,Sorting Backlog,3,10.9,Delayed,1.0
+SHP10214,2026-10-14,Chennai,Chennai-Central,Carrier A,379,Rain,High,Normal,2,9.2,Delayed,1.4
+SHP10215,2026-10-14,Chennai,Chennai-Ambattur,Carrier A,403,Clear,Low,Normal,2,3.8,On Time,4.5
+SHP10216,2026-09-20,Bengaluru,BLR-Yelahanka,Carrier A,23,Clear,Moderate,Normal,3,5.9,Delayed,2.5
+SHP10217,2026-09-30,Kochi,Kochi-City,Carrier B,67,Rain,High,Normal,2,2.1,On Time,3.9
+SHP10218,2026-09-11,Chennai,Chennai-Central,Carrier B,243,Rain,Moderate,Normal,2,5.5,Delayed,2.5
+SHP10219,2026-10-28,Chennai,Chennai-Tambaram,Carrier C,423,Clear,Low,Normal,1,5.8,Delayed,2.9
+SHP10220,2026-10-25,Hyderabad,HYD-Gachibowli,Carrier C,341,Clear,High,Normal,2,13.0,Delayed,1.0
+SHP10221,2026-09-28,Chennai,Chennai-Ambattur,Carrier B,423,Rain,Low,Normal,2,8.3,Delayed,2.6
+SHP10222,2026-09-25,Hyderabad,HYD-Gachibowli,Carrier B,407,Clear,Moderate,Normal,2,0.4,On Time,4.4
+SHP10223,2026-10-09,Chennai,Chennai-Tambaram,Carrier A,408,Rain,High,Sorting Backlog,3,13.8,Delayed,1.0
+SHP10224,2026-10-03,Chennai,Chennai-Tambaram,Carrier A,104,Clear,High,Staff Shortage,4,11.3,Delayed,1.1
+SHP10225,2026-09-01,Coimbatore,CBE-Pollachi,Carrier B,167,Clear,Moderate,Normal,1,2.4,On Time,3.3
+SHP10226,2026-10-27,Bengaluru,BLR-Electronic-City,Carrier A,420,Rain,Moderate,Normal,1,7.4,Delayed,2.4
+SHP10227,2026-09-27,Kochi,Kochi-Aluva,Carrier B,126,Clear,Low,Sorting Backlog,1,8.7,Delayed,2.3
+SHP10228,2026-10-27,Kochi,Kochi-City,Carrier A,436,Clear,High,Normal,1,5.3,Delayed,2.6
+SHP10229,2026-10-22,Hyderabad,HYD-Gachibowli,Carrier B,48,Clear,High,Sorting Backlog,3,9.0,Delayed,2.5
+SHP10230,2026-09-13,Chennai,Chennai-Central,Carrier C,364,Clear,Moderate,Normal,3,3.5,On Time,3.7
+SHP10231,2026-10-11,Hyderabad,HYD-Gachibowli,Carrier C,412,Clear,Low,Normal,3,7.2,Delayed,2.4
+SHP10232,2026-09-03,Kochi,Kochi-Aluva,Carrier B,321,Clear,Low,Staff Shortage,2,14.7,Delayed,1.0
+SHP10233,2026-10-09,Kochi,Kochi-Thrissur,Carrier B,385,Clear,Low,Sorting Backlog,2,4.3,Delayed,3.9
+SHP10234,2026-09-06,Kochi,Kochi-City,Carrier B,149,Rain,Moderate,Normal,2,4.9,Delayed,3.0
+SHP10235,2026-09-08,Bengaluru,BLR-Yelahanka,Carrier B,331,Clear,Moderate,Normal,1,1.2,On Time,4.6
+SHP10236,2026-09-27,Chennai,Chennai-Central,Carrier A,367,Clear,High,Normal,3,9.3,Delayed,2.0
+SHP10237,2026-09-09,Bengaluru,BLR-Whitefield,Carrier B,54,Clear,Moderate,Normal,4,2.6,On Time,3.1
+SHP10238,2026-10-07,Bengaluru,BLR-Yelahanka,Carrier B,69,Rain,Low,Normal,2,2.2,On Time,3.0
+SHP10239,2026-10-03,Coimbatore,CBE-Pollachi,Carrier C,359,Rain,Moderate,Normal,3,2.2,On Time,3.8
+SHP10240,2026-10-21,Bengaluru,BLR-Whitefield,Carrier B,292,Clear,Moderate,Sorting Backlog,2,3.7,On Time,2.4
+SHP10241,2026-10-12,Chennai,Chennai-Central,Carrier B,168,Clear,Moderate,Normal,1,3.0,On Time,3.4
+SHP10242,2026-10-14,Hyderabad,HYD-Gachibowli,Carrier B,145,Clear,Moderate,Normal,2,4.4,Delayed,3.2
+SHP10243,2026-09-24,Bengaluru,BLR-Yelahanka,Carrier B,318,Rain,High,Normal,2,6.7,Delayed,2.1
+SHP10244,2026-09-15,Chennai,Chennai-Tambaram,Carrier B,132,Rain,High,Normal,1,5.9,Delayed,2.5
+SHP10245,2026-10-29,Hyderabad,HYD-Kukatpally,Carrier A,402,Clear,Low,Normal,3,2.1,On Time,3.4
+SHP10246,2026-10-24,Coimbatore,CBE-Mettupalayam,Carrier B,425,Rain,Low,Normal,3,3.9,On Time,3.6
+SHP10247,2026-10-02,Kochi,Kochi-Aluva,Carrier C,372,Rain,Moderate,Normal,2,7.8,Delayed,1.3
+SHP10248,2026-10-02,Coimbatore,CBE-Mettupalayam,Carrier B,243,Clear,Low,Sorting Backlog,2,5.5,Delayed,1.6
+SHP10249,2026-09-24,Chennai,Chennai-Tambaram,Carrier A,328,Clear,Moderate,Sorting Backlog,4,12.3,Delayed,1.0
+SHP10250,2026-10-11,Bengaluru,BLR-Whitefield,Carrier B,300,Clear,Low,Normal,3,2.1,On Time,4.3
+SHP10251,2026-10-22,Bengaluru,BLR-Electronic-City,Carrier C,191,Clear,Moderate,Sorting Backlog,3,13.5,Delayed,1.0
+SHP10252,2026-10-19,Coimbatore,CBE-City,Carrier A,212,Rain,Low,Normal,2,5.7,Delayed,2.0
+SHP10253,2026-10-19,Chennai,Chennai-Ambattur,Carrier C,224,Clear,Moderate,Normal,4,4.8,Delayed,3.0
+SHP10254,2026-10-28,Bengaluru,BLR-Yelahanka,Carrier C,404,Clear,High,Normal,1,9.3,Delayed,1.6
+SHP10255,2026-10-22,Chennai,Chennai-Central,Carrier B,194,Clear,Low,Normal,3,1.9,On Time,4.0
+SHP10256,2026-09-12,Kochi,Kochi-Thrissur,Carrier C,392,Clear,Low,Normal,1,7.4,Delayed,1.9
+SHP10257,2026-10-09,Kochi,Kochi-Aluva,Carrier C,433,Clear,Moderate,Staff Shortage,3,6.5,Delayed,2.6
+SHP10258,2026-09-02,Kochi,Kochi-City,Carrier C,350,Clear,High,Normal,2,8.1,Delayed,1.0
+SHP10259,2026-09-03,Kochi,Kochi-Thrissur,Carrier B,288,Clear,Low,Sorting Backlog,2,5.9,Delayed,2.1
+SHP10260,2026-10-19,Kochi,Kochi-City,Carrier A,356,Clear,Moderate,Normal,2,3.7,On Time,2.7
+SHP10261,2026-10-07,Kochi,Kochi-Aluva,Carrier A,241,Clear,Low,Normal,1,1.9,On Time,4.6
+SHP10262,2026-10-19,Chennai,Chennai-Tambaram,Carrier B,198,Clear,Moderate,Sorting Backlog,3,7.6,Delayed,2.3
+SHP10263,2026-10-26,Kochi,Kochi-Thrissur,Carrier A,291,Clear,Moderate,Normal,4,5.0,Delayed,2.9
+SHP10264,2026-09-17,Bengaluru,BLR-Electronic-City,Carrier A,263,Clear,Moderate,Normal,4,1.6,On Time,3.3
+SHP10265,2026-10-29,Coimbatore,CBE-City,Carrier C,250,Clear,High,Normal,2,9.9,Delayed,1.5
+SHP10266,2026-10-19,Bengaluru,BLR-Electronic-City,Carrier C,140,Clear,Low,Normal,3,5.7,Delayed,3.3
+SHP10267,2026-09-02,Chennai,Chennai-Central,Carrier B,284,Clear,High,Normal,3,6.1,Delayed,2.8
+SHP10268,2026-09-02,Kochi,Kochi-City,Carrier C,275,Clear,Low,Normal,2,5.2,Delayed,2.8
+SHP10269,2026-09-28,Kochi,Kochi-Aluva,Carrier C,175,Rain,High,Normal,1,5.7,Delayed,2.9
+SHP10270,2026-10-24,Kochi,Kochi-Thrissur,Carrier B,163,Clear,Moderate,Sorting Backlog,3,10.9,Delayed,1.0
+SHP10271,2026-09-23,Kochi,Kochi-Aluva,Carrier A,205,Clear,High,Normal,4,3.6,On Time,3.8
+SHP10272,2026-10-07,Bengaluru,BLR-Whitefield,Carrier B,49,Rain,Low,Normal,3,2.9,On Time,4.0
+SHP10273,2026-10-02,Kochi,Kochi-City,Carrier B,268,Clear,Low,Normal,2,3.4,On Time,3.3
+SHP10274,2026-10-03,Kochi,Kochi-Aluva,Carrier B,75,Clear,Moderate,Sorting Backlog,2,11.7,Delayed,1.0
+SHP10275,2026-09-01,Kochi,Kochi-Thrissur,Carrier B,368,Rain,Moderate,Normal,2,9.3,Delayed,1.1
+SHP10276,2026-09-19,Bengaluru,BLR-Yelahanka,Carrier A,375,Rain,Low,Normal,3,7.3,Delayed,2.3
+SHP10277,2026-09-02,Kochi,Kochi-City,Carrier B,107,Clear,Moderate,Normal,3,2.1,On Time,3.7
+SHP10278,2026-10-23,Bengaluru,BLR-Whitefield,Carrier C,129,Clear,Low,Normal,1,0.4,On Time,4.1
+SHP10279,2026-10-14,Chennai,Chennai-Ambattur,Carrier B,317,Clear,Moderate,Staff Shortage,3,8.6,Delayed,1.6
+SHP10280,2026-09-26,Hyderabad,HYD-Secunderabad,Carrier C,290,Clear,High,Normal,2,6.9,Delayed,2.7
+SHP10281,2026-10-02,Kochi,Kochi-City,Carrier C,234,Clear,Moderate,Normal,4,6.4,Delayed,2.4
+SHP10282,2026-09-06,Hyderabad,HYD-Gachibowli,Carrier C,150,Clear,Low,Normal,2,2.2,On Time,3.7
+SHP10283,2026-10-02,Chennai,Chennai-Ambattur,Carrier C,374,Clear,Moderate,Normal,1,5.3,Delayed,2.9
+SHP10284,2026-10-25,Kochi,Kochi-Aluva,Carrier C,201,Clear,Low,Sorting Backlog,2,5.8,Delayed,2.6
+SHP10285,2026-09-04,Coimbatore,CBE-Mettupalayam,Carrier B,377,Rain,High,Sorting Backlog,2,7.9,Delayed,1.0
+SHP10286,2026-10-25,Coimbatore,CBE-Pollachi,Carrier A,225,Clear,Low,Normal,1,7.2,Delayed,2.4
+SHP10287,2026-09-11,Kochi,Kochi-Aluva,Carrier B,427,Clear,Moderate,Staff Shortage,2,13.4,Delayed,1.0
+SHP10288,2026-10-26,Bengaluru,BLR-Electronic-City,Carrier B,64,Clear,High,Normal,2,10.6,Delayed,1.0
+SHP10289,2026-10-29,Hyderabad,HYD-Gachibowli,Carrier A,102,Clear,High,Normal,3,3.3,On Time,4.0
+SHP10290,2026-09-17,Hyderabad,HYD-Kukatpally,Carrier A,175,Clear,Moderate,Normal,1,1.3,On Time,4.8
+SHP10291,2026-10-08,Kochi,Kochi-Thrissur,Carrier C,386,Rain,High,Normal,2,14.7,Delayed,1.0
+SHP10292,2026-09-24,Kochi,Kochi-Aluva,Carrier C,177,Clear,High,Staff Shortage,1,11.7,Delayed,1.0
+SHP10293,2026-09-05,Bengaluru,BLR-Whitefield,Carrier C,155,Clear,Moderate,Sorting Backlog,3,10.1,Delayed,1.0
+SHP10294,2026-10-22,Bengaluru,BLR-Whitefield,Carrier A,354,Clear,Moderate,Normal,1,6.1,Delayed,3.0
+SHP10295,2026-10-04,Chennai,Chennai-Ambattur,Carrier A,394,Clear,Moderate,Staff Shortage,4,4.4,Delayed,2.1
+SHP10296,2026-09-06,Bengaluru,BLR-Whitefield,Carrier A,444,Clear,Moderate,Normal,3,5.6,Delayed,2.6
+SHP10297,2026-09-22,Bengaluru,BLR-Whitefield,Carrier A,126,Clear,Moderate,Staff Shortage,2,4.9,Delayed,3.1
+SHP10298,2026-09-11,Hyderabad,HYD-Secunderabad,Carrier A,112,Heavy Rain,Moderate,Staff Shortage,2,10.3,Delayed,1.0
+SHP10299,2026-10-18,Kochi,Kochi-City,Carrier A,8,Clear,Low,Normal,1,2.3,On Time,3.9
+SHP10300,2026-09-16,Bengaluru,BLR-Electronic-City,Carrier C,97,Clear,Low,Normal,2,0.0,On Time,5.0
+SHP10301,2026-10-03,Hyderabad,HYD-Kukatpally,Carrier B,411,Clear,Low,Staff Shortage,3,6.7,Delayed,1.5
+SHP10302,2026-09-09,Coimbatore,CBE-City,Carrier A,10,Clear,Low,Normal,4,3.9,On Time,4.1
+SHP10303,2026-10-30,Chennai,Chennai-Ambattur,Carrier A,292,Heavy Rain,Low,Staff Shortage,1,10.0,Delayed,1.0
+SHP10304,2026-10-29,Chennai,Chennai-Ambattur,Carrier B,110,Clear,Moderate,Normal,2,1.1,On Time,4.5
+SHP10305,2026-09-06,Kochi,Kochi-City,Carrier A,150,Rain,Low,Normal,3,7.0,Delayed,2.1
+SHP10306,2026-09-16,Bengaluru,BLR-Whitefield,Carrier C,275,Clear,High,Staff Shortage,3,6.2,Delayed,2.5
+SHP10307,2026-09-29,Chennai,Chennai-Ambattur,Carrier A,428,Clear,Low,Normal,1,4.4,Delayed,2.4
+SHP10308,2026-09-03,Kochi,Kochi-City,Carrier A,382,Clear,Low,Normal,2,2.3,On Time,4.4
+SHP10309,2026-09-20,Bengaluru,BLR-Electronic-City,Carrier A,100,Rain,Moderate,Normal,2,4.5,Delayed,3.2
+SHP10310,2026-10-30,Bengaluru,BLR-Electronic-City,Carrier A,233,Clear,Moderate,Sorting Backlog,3,13.2,Delayed,1.0
+SHP10311,2026-10-29,Kochi,Kochi-City,Carrier B,206,Clear,Low,Normal,2,0.0,On Time,4.0
+SHP10312,2026-10-06,Bengaluru,BLR-Yelahanka,Carrier B,216,Heavy Rain,High,Sorting Backlog,2,17.2,Delayed,1.0
+SHP10313,2026-09-19,Kochi,Kochi-City,Carrier B,10,Clear,High,Normal,4,1.9,On Time,4.0
+SHP10314,2026-09-26,Bengaluru,BLR-Whitefield,Carrier A,116,Clear,Moderate,Sorting Backlog,3,15.2,Delayed,1.0
+SHP10315,2026-09-03,Kochi,Kochi-Thrissur,Carrier B,380,Clear,Moderate,Sorting Backlog,4,7.8,Delayed,2.2
+SHP10316,2026-09-19,Coimbatore,CBE-Mettupalayam,Carrier B,383,Heavy Rain,High,Normal,2,13.7,Delayed,1.0
+SHP10317,2026-09-20,Chennai,Chennai-Tambaram,Carrier C,327,Clear,Moderate,Normal,1,6.2,Delayed,3.5
+SHP10318,2026-10-02,Chennai,Chennai-Ambattur,Carrier A,110,Rain,Moderate,Normal,4,1.9,On Time,4.0
+SHP10319,2026-09-07,Hyderabad,HYD-Secunderabad,Carrier A,143,Rain,High,Normal,2,5.6,Delayed,1.2
+SHP10320,2026-10-22,Chennai,Chennai-Ambattur,Carrier B,303,Clear,Low,Normal,2,0.0,On Time,4.6
+SHP10321,2026-10-11,Kochi,Kochi-City,Carrier B,405,Clear,Moderate,Normal,2,8.6,Delayed,2.2
+SHP10322,2026-10-03,Chennai,Chennai-Tambaram,Carrier B,100,Clear,Low,Normal,1,0.0,On Time,4.1
+SHP10323,2026-10-10,Chennai,Chennai-Tambaram,Carrier B,392,Clear,High,Normal,2,7.4,Delayed,1.5
+SHP10324,2026-10-09,Hyderabad,HYD-Secunderabad,Carrier B,341,Rain,Moderate,Normal,3,7.6,Delayed,1.5
+SHP10325,2026-09-18,Bengaluru,BLR-Whitefield,Carrier C,301,Rain,Moderate,Normal,4,8.0,Delayed,1.3
+SHP10326,2026-10-10,Kochi,Kochi-City,Carrier B,393,Clear,Low,Sorting Backlog,4,5.7,Delayed,2.4
+SHP10327,2026-09-01,Bengaluru,BLR-Whitefield,Carrier C,420,Clear,Low,Normal,1,6.1,Delayed,2.9
+SHP10328,2026-09-11,Bengaluru,BLR-Whitefield,Carrier B,218,Clear,Moderate,Normal,2,2.6,On Time,4.5
+SHP10329,2026-09-28,Chennai,Chennai-Central,Carrier C,295,Clear,Moderate,Normal,1,1.7,On Time,2.8
+SHP10330,2026-10-27,Chennai,Chennai-Tambaram,Carrier C,26,Clear,Moderate,Staff Shortage,3,8.2,Delayed,1.5
+SHP10331,2026-09-25,Bengaluru,BLR-Whitefield,Carrier A,197,Clear,Low,Sorting Backlog,2,6.3,Delayed,2.5
+SHP10332,2026-10-20,Coimbatore,CBE-Pollachi,Carrier C,154,Clear,High,Staff Shortage,3,12.3,Delayed,1.0
+SHP10333,2026-09-23,Chennai,Chennai-Central,Carrier A,372,Clear,Low,Sorting Backlog,3,7.5,Delayed,2.9
+SHP10334,2026-10-01,Kochi,Kochi-Thrissur,Carrier C,251,Clear,High,Normal,2,6.8,Delayed,1.2
+SHP10335,2026-09-30,Kochi,Kochi-Aluva,Carrier B,271,Clear,Low,Staff Shortage,2,7.3,Delayed,1.0
+SHP10336,2026-10-12,Kochi,Kochi-Thrissur,Carrier A,255,Clear,Moderate,Normal,4,6.8,Delayed,3.3
+SHP10337,2026-10-05,Kochi,Kochi-Aluva,Carrier B,7,Rain,Low,Normal,4,0.0,On Time,5.0
+SHP10338,2026-09-07,Kochi,Kochi-Thrissur,Carrier C,397,Clear,High,Sorting Backlog,2,10.7,Delayed,1.0
+SHP10339,2026-10-30,Kochi,Kochi-City,Carrier A,320,Heavy Rain,Moderate,Normal,2,9.8,Delayed,1.3
+SHP10340,2026-09-16,Bengaluru,BLR-Whitefield,Carrier B,80,Rain,Low,Normal,4,6.2,Delayed,2.6
+SHP10341,2026-09-26,Kochi,Kochi-City,Carrier B,91,Clear,Moderate,Normal,1,2.1,On Time,3.6
+SHP10342,2026-10-18,Coimbatore,CBE-Pollachi,Carrier C,274,Rain,Low,Normal,2,5.8,Delayed,2.6
+SHP10343,2026-10-27,Kochi,Kochi-Thrissur,Carrier A,229,Clear,Low,Normal,1,0.0,On Time,4.8
+SHP10344,2026-10-22,Chennai,Chennai-Central,Carrier A,22,Clear,High,Normal,2,2.9,On Time,4.6
+SHP10345,2026-10-30,Bengaluru,BLR-Yelahanka,Carrier A,117,Clear,Moderate,Normal,1,6.9,Delayed,2.7
+SHP10346,2026-10-19,Coimbatore,CBE-Mettupalayam,Carrier B,255,Clear,High,Normal,2,8.8,Delayed,2.4
+SHP10347,2026-09-02,Kochi,Kochi-City,Carrier B,237,Clear,Moderate,Staff Shortage,2,3.0,On Time,2.9
+SHP10348,2026-09-01,Bengaluru,BLR-Whitefield,Carrier C,333,Clear,Moderate,Normal,2,6.7,Delayed,2.1
+SHP10349,2026-10-18,Coimbatore,CBE-Mettupalayam,Carrier A,283,Clear,Low,Normal,4,0.9,On Time,4.4
+SHP10350,2026-09-12,Hyderabad,HYD-Gachibowli,Carrier B,206,Clear,Low,Sorting Backlog,3,6.1,Delayed,1.5
+SHP10351,2026-09-05,Hyderabad,HYD-Gachibowli,Carrier A,87,Clear,High,Staff Shortage,3,7.2,Delayed,2.7
+SHP10352,2026-10-07,Bengaluru,BLR-Whitefield,Carrier A,129,Rain,High,Normal,3,8.1,Delayed,2.1
+SHP10353,2026-10-02,Kochi,Kochi-Aluva,Carrier B,179,Clear,Low,Normal,1,1.6,On Time,3.9
+SHP10354,2026-10-29,Chennai,Chennai-Ambattur,Carrier B,73,Clear,Low,Staff Shortage,2,3.9,On Time,3.1
+SHP10355,2026-10-25,Coimbatore,CBE-Mettupalayam,Carrier B,51,Rain,Moderate,Sorting Backlog,4,14.6,Delayed,1.0
+SHP10356,2026-09-09,Chennai,Chennai-Tambaram,Carrier C,376,Clear,High,Normal,2,6.6,Delayed,1.9
+SHP10357,2026-10-11,Chennai,Chennai-Ambattur,Carrier B,260,Clear,Low,Normal,1,0.0,On Time,5.0
+SHP10358,2026-10-05,Bengaluru,BLR-Whitefield,Carrier C,219,Clear,Moderate,Normal,3,5.7,Delayed,2.5
+SHP10359,2026-09-19,Hyderabad,HYD-Kukatpally,Carrier C,34,Clear,High,Normal,2,8.2,Delayed,2.1
+SHP10360,2026-10-18,Kochi,Kochi-City,Carrier B,285,Heavy Rain,Low,Normal,2,9.1,Delayed,1.5
+SHP10361,2026-09-16,Bengaluru,BLR-Electronic-City,Carrier C,416,Clear,Low,Normal,4,8.7,Delayed,2.7
+SHP10362,2026-09-03,Bengaluru,BLR-Whitefield,Carrier B,241,Heavy Rain,Moderate,Normal,3,9.5,Delayed,1.0
+SHP10363,2026-09-20,Chennai,Chennai-Ambattur,Carrier A,252,Clear,High,Normal,2,7.1,Delayed,1.8
+SHP10364,2026-09-24,Kochi,Kochi-Thrissur,Carrier B,372,Clear,Low,Normal,4,6.5,Delayed,1.6
+SHP10365,2026-10-24,Kochi,Kochi-Thrissur,Carrier A,29,Clear,Moderate,Staff Shortage,3,2.8,On Time,3.1
+SHP10366,2026-10-26,Chennai,Chennai-Tambaram,Carrier B,78,Clear,Moderate,Normal,3,5.6,Delayed,3.0
+SHP10367,2026-10-03,Bengaluru,BLR-Electronic-City,Carrier B,210,Clear,Moderate,Normal,1,0.0,On Time,5.0
+SHP10368,2026-09-24,Chennai,Chennai-Ambattur,Carrier A,318,Rain,Moderate,Staff Shortage,1,11.2,Delayed,1.1
+SHP10369,2026-10-22,Kochi,Kochi-City,Carrier A,98,Rain,Moderate,Normal,3,5.4,Delayed,2.7
+SHP10370,2026-09-11,Bengaluru,BLR-Electronic-City,Carrier C,379,Clear,Moderate,Normal,4,2.1,On Time,3.4
+SHP10371,2026-10-19,Chennai,Chennai-Ambattur,Carrier B,131,Heavy Rain,Moderate,Normal,3,7.6,Delayed,2.4
+SHP10372,2026-09-08,Kochi,Kochi-Thrissur,Carrier A,429,Rain,Moderate,Normal,1,3.1,On Time,3.0
+SHP10373,2026-10-06,Bengaluru,BLR-Electronic-City,Carrier B,29,Clear,Moderate,Staff Shortage,1,8.8,Delayed,1.0
+SHP10374,2026-10-08,Kochi,Kochi-Aluva,Carrier B,338,Clear,High,Normal,3,9.6,Delayed,1.1
+SHP10375,2026-10-10,Kochi,Kochi-Aluva,Carrier B,359,Clear,Low,Normal,1,3.6,On Time,2.3
+SHP10376,2026-09-20,Coimbatore,CBE-City,Carrier C,120,Clear,High,Normal,2,6.6,Delayed,1.6
+SHP10377,2026-10-05,Bengaluru,BLR-Whitefield,Carrier B,52,Clear,High,Normal,1,2.5,On Time,4.7
+SHP10378,2026-10-18,Hyderabad,HYD-Kukatpally,Carrier A,230,Clear,Low,Sorting Backlog,1,6.8,Delayed,1.4
+SHP10379,2026-09-25,Bengaluru,BLR-Electronic-City,Carrier C,270,Rain,Moderate,Normal,3,7.6,Delayed,1.3
+SHP10380,2026-10-05,Chennai,Chennai-Central,Carrier C,103,Clear,Moderate,Normal,3,3.5,On Time,3.4
+SHP10381,2026-09-25,Hyderabad,HYD-Secunderabad,Carrier A,15,Clear,Low,Normal,2,1.7,On Time,4.1
+SHP10382,2026-09-29,Chennai,Chennai-Ambattur,Carrier A,89,Heavy Rain,Moderate,Normal,2,4.5,Delayed,2.9
+SHP10383,2026-09-18,Bengaluru,BLR-Whitefield,Carrier A,409,Rain,Low,Normal,3,5.4,Delayed,1.7
+SHP10384,2026-10-16,Bengaluru,BLR-Whitefield,Carrier B,218,Clear,Low,Normal,2,0.0,On Time,5.0
+SHP10385,2026-09-18,Bengaluru,BLR-Whitefield,Carrier B,177,Rain,High,Normal,2,11.4,Delayed,1.0
+SHP10386,2026-09-02,Coimbatore,CBE-Mettupalayam,Carrier B,395,Clear,Low,Normal,4,3.8,On Time,3.9
+SHP10387,2026-10-24,Hyderabad,HYD-Secunderabad,Carrier C,213,Clear,High,Normal,1,8.3,Delayed,1.4
+SHP10388,2026-10-05,Coimbatore,CBE-City,Carrier C,386,Clear,Moderate,Normal,4,4.5,Delayed,3.5
+SHP10389,2026-09-16,Kochi,Kochi-Thrissur,Carrier A,68,Clear,High,Normal,2,5.7,Delayed,3.3
+SHP10390,2026-10-11,Hyderabad,HYD-Secunderabad,Carrier A,262,Clear,Moderate,Sorting Backlog,2,12.0,Delayed,1.0
+SHP10391,2026-10-06,Coimbatore,CBE-Mettupalayam,Carrier B,336,Clear,Low,Normal,2,7.5,Delayed,2.4
+SHP10392,2026-10-03,Kochi,Kochi-Aluva,Carrier A,125,Clear,Moderate,Normal,4,4.4,Delayed,2.4
+SHP10393,2026-09-04,Kochi,Kochi-Thrissur,Carrier B,302,Clear,Low,Normal,2,2.4,On Time,3.9
+SHP10394,2026-10-03,Hyderabad,HYD-Secunderabad,Carrier C,58,Clear,Moderate,Normal,2,0.0,On Time,5.0
+SHP10395,2026-09-14,Chennai,Chennai-Central,Carrier A,335,Rain,High,Normal,4,10.7,Delayed,1.1
+SHP10396,2026-09-21,Hyderabad,HYD-Secunderabad,Carrier B,276,Clear,Low,Normal,2,2.2,On Time,5.0
+SHP10397,2026-10-18,Kochi,Kochi-Thrissur,Carrier C,245,Clear,Moderate,Normal,2,5.5,Delayed,3.0
+SHP10398,2026-09-20,Hyderabad,HYD-Kukatpally,Carrier A,247,Clear,Moderate,Normal,2,5.1,Delayed,2.6
+SHP10399,2026-10-26,Kochi,Kochi-Aluva,Carrier A,22,Clear,High,Sorting Backlog,3,11.0,Delayed,2.2
+SHP10400,2026-09-08,Kochi,Kochi-City,Carrier B,191,Clear,Moderate,Staff Shortage,1,7.9,Delayed,2.7
+SHP10401,2026-09-07,Kochi,Kochi-City,Carrier A,350,Rain,Low,Normal,1,7.4,Delayed,1.2
+SHP10402,2026-09-03,Hyderabad,HYD-Secunderabad,Carrier C,148,Clear,Moderate,Normal,2,0.0,On Time,4.2
+SHP10403,2026-09-17,Chennai,Chennai-Tambaram,Carrier A,266,Clear,Low,Normal,2,0.0,On Time,4.1
+SHP10404,2026-10-03,Chennai,Chennai-Ambattur,Carrier B,445,Rain,Moderate,Normal,4,12.1,Delayed,1.0
+SHP10405,2026-10-18,Bengaluru,BLR-Whitefield,Carrier B,368,Clear,High,Sorting Backlog,4,14.1,Delayed,1.0
+SHP10406,2026-09-12,Coimbatore,CBE-Pollachi,Carrier C,435,Clear,Moderate,Normal,3,4.6,Delayed,3.3
+SHP10407,2026-10-29,Bengaluru,BLR-Whitefield,Carrier A,243,Clear,High,Normal,3,5.3,Delayed,1.9
+SHP10408,2026-10-21,Hyderabad,HYD-Secunderabad,Carrier A,308,Clear,Low,Normal,3,0.0,On Time,4.3
+SHP10409,2026-09-22,Bengaluru,BLR-Electronic-City,Carrier A,302,Clear,Moderate,Normal,1,7.9,Delayed,1.8
+SHP10410,2026-10-25,Bengaluru,BLR-Whitefield,Carrier A,80,Clear,High,Normal,3,4.0,On Time,2.3
+SHP10411,2026-09-22,Bengaluru,BLR-Electronic-City,Carrier A,192,Clear,Low,Normal,2,4.6,Delayed,2.6
+SHP10412,2026-10-16,Bengaluru,BLR-Electronic-City,Carrier B,337,Rain,High,Normal,2,9.6,Delayed,1.9
+SHP10413,2026-09-30,Hyderabad,HYD-Kukatpally,Carrier A,392,Rain,Low,Normal,3,5.7,Delayed,1.8
+SHP10414,2026-10-08,Chennai,Chennai-Tambaram,Carrier A,250,Rain,Moderate,Normal,2,11.3,Delayed,1.4
+SHP10415,2026-10-08,Kochi,Kochi-Aluva,Carrier C,134,Clear,High,Normal,3,6.2,Delayed,3.0
+SHP10416,2026-10-15,Coimbatore,CBE-Pollachi,Carrier A,319,Clear,Moderate,Normal,2,5.4,Delayed,2.6
+SHP10417,2026-10-21,Bengaluru,BLR-Yelahanka,Carrier A,415,Clear,Low,Normal,3,9.8,Delayed,1.0
+SHP10418,2026-10-24,Chennai,Chennai-Central,Carrier A,287,Clear,Moderate,Normal,1,7.5,Delayed,2.4
+SHP10419,2026-09-08,Coimbatore,CBE-Mettupalayam,Carrier C,83,Clear,Moderate,Normal,3,2.0,On Time,3.5
+SHP10420,2026-09-27,Chennai,Chennai-Ambattur,Carrier A,76,Clear,High,Normal,3,7.1,Delayed,1.7
+SHP10421,2026-09-27,Kochi,Kochi-City,Carrier C,267,Clear,Moderate,Sorting Backlog,2,10.1,Delayed,1.1
+SHP10422,2026-10-04,Coimbatore,CBE-Mettupalayam,Carrier C,195,Heavy Rain,Moderate,Normal,2,14.0,Delayed,1.0
+SHP10423,2026-09-21,Chennai,Chennai-Central,Carrier A,371,Clear,Moderate,Normal,1,5.2,Delayed,2.1
+SHP10424,2026-09-30,Bengaluru,BLR-Yelahanka,Carrier C,379,Clear,Moderate,Normal,1,5.2,Delayed,2.6
+SHP10425,2026-10-03,Kochi,Kochi-City,Carrier A,434,Clear,Moderate,Staff Shortage,3,8.6,Delayed,1.8
+SHP10426,2026-09-28,Hyderabad,HYD-Secunderabad,Carrier A,67,Rain,Moderate,Normal,4,5.2,Delayed,2.4
+SHP10427,2026-10-17,Chennai,Chennai-Ambattur,Carrier C,384,Clear,High,Normal,2,7.0,Delayed,2.1
+SHP10428,2026-10-03,Chennai,Chennai-Ambattur,Carrier B,16,Rain,Moderate,Sorting Backlog,3,9.8,Delayed,1.0
+SHP10429,2026-09-05,Coimbatore,CBE-Mettupalayam,Carrier B,145,Clear,Moderate,Normal,3,3.1,On Time,4.0
+SHP10430,2026-10-30,Hyderabad,HYD-Kukatpally,Carrier A,258,Clear,Low,Normal,2,3.3,On Time,3.6
+SHP10431,2026-10-18,Kochi,Kochi-Aluva,Carrier B,47,Clear,Low,Normal,3,0.0,On Time,4.8
+SHP10432,2026-09-19,Bengaluru,BLR-Yelahanka,Carrier C,21,Rain,Low,Normal,3,5.7,Delayed,2.8
+SHP10433,2026-09-04,Kochi,Kochi-Aluva,Carrier A,67,Clear,Low,Staff Shortage,2,6.9,Delayed,2.2
+SHP10434,2026-10-05,Hyderabad,HYD-Secunderabad,Carrier A,257,Clear,Moderate,Normal,2,1.9,On Time,3.7
+SHP10435,2026-10-19,Kochi,Kochi-Aluva,Carrier A,380,Clear,Moderate,Normal,1,6.9,Delayed,2.7
+SHP10436,2026-09-17,Chennai,Chennai-Tambaram,Carrier A,296,Clear,Moderate,Staff Shortage,4,6.1,Delayed,2.5
+SHP10437,2026-10-14,Hyderabad,HYD-Gachibowli,Carrier C,12,Clear,High,Normal,4,7.1,Delayed,2.0
+SHP10438,2026-09-28,Coimbatore,CBE-City,Carrier B,329,Clear,High,Normal,3,3.9,On Time,3.2
+SHP10439,2026-09-30,Bengaluru,BLR-Yelahanka,Carrier C,94,Clear,High,Normal,1,4.2,Delayed,3.1
+SHP10440,2026-09-29,Hyderabad,HYD-Gachibowli,Carrier A,212,Clear,Moderate,Normal,2,4.3,Delayed,3.0
+SHP10441,2026-10-16,Kochi,Kochi-City,Carrier B,296,Clear,Moderate,Normal,1,4.6,Delayed,3.2
+SHP10442,2026-10-23,Hyderabad,HYD-Kukatpally,Carrier A,288,Clear,Moderate,Normal,1,4.4,Delayed,2.6
+SHP10443,2026-09-06,Kochi,Kochi-Thrissur,Carrier A,122,Clear,Low,Normal,3,4.4,Delayed,2.6
+SHP10444,2026-10-05,Bengaluru,BLR-Yelahanka,Carrier A,353,Rain,Moderate,Normal,4,6.9,Delayed,2.5
+SHP10445,2026-10-30,Hyderabad,HYD-Gachibowli,Carrier A,179,Clear,High,Normal,4,6.4,Delayed,2.3
+SHP10446,2026-10-11,Kochi,Kochi-City,Carrier B,80,Clear,High,Normal,3,2.8,On Time,4.1
+SHP10447,2026-10-07,Kochi,Kochi-Thrissur,Carrier C,105,Rain,Low,Normal,1,9.6,Delayed,1.4
+SHP10448,2026-09-24,Hyderabad,HYD-Secunderabad,Carrier B,418,Clear,Moderate,Normal,2,8.1,Delayed,1.5
+SHP10449,2026-09-29,Hyderabad,HYD-Kukatpally,Carrier A,155,Rain,High,Normal,2,8.4,Delayed,1.9
+SHP10450,2026-10-19,Chennai,Chennai-Tambaram,Carrier A,404,Clear,Low,Normal,3,0.0,On Time,5.0
+SHP10451,2026-10-16,Hyderabad,HYD-Secunderabad,Carrier A,274,Heavy Rain,Moderate,Normal,3,10.5,Delayed,1.1
+SHP10452,2026-10-23,Chennai,Chennai-Ambattur,Carrier B,75,Clear,High,Normal,2,7.9,Delayed,2.2
+SHP10453,2026-10-01,Bengaluru,BLR-Yelahanka,Carrier C,184,Clear,Moderate,Sorting Backlog,2,5.3,Delayed,2.7
+SHP10454,2026-10-05,Bengaluru,BLR-Yelahanka,Carrier C,128,Clear,Low,Normal,1,6.1,Delayed,3.0
+SHP10455,2026-10-30,Kochi,Kochi-City,Carrier A,385,Heavy Rain,Moderate,Staff Shortage,2,11.1,Delayed,1.0
+SHP10456,2026-10-03,Coimbatore,CBE-Pollachi,Carrier B,297,Rain,High,Normal,2,6.7,Delayed,2.4
+SHP10457,2026-10-22,Chennai,Chennai-Central,Carrier B,289,Clear,Moderate,Staff Shortage,1,9.8,Delayed,2.5
+SHP10458,2026-09-21,Bengaluru,BLR-Whitefield,Carrier B,199,Clear,Low,Normal,2,3.1,On Time,3.8
+SHP10459,2026-10-02,Bengaluru,BLR-Yelahanka,Carrier B,403,Heavy Rain,Moderate,Staff Shortage,3,15.4,Delayed,1.0
+SHP10460,2026-09-23,Coimbatore,CBE-City,Carrier B,232,Clear,Moderate,Normal,2,9.1,Delayed,1.2
+SHP10461,2026-10-03,Kochi,Kochi-Thrissur,Carrier B,435,Rain,Moderate,Normal,1,14.1,Delayed,1.0
+SHP10462,2026-09-03,Chennai,Chennai-Tambaram,Carrier A,434,Rain,Moderate,Normal,2,6.6,Delayed,2.7
+SHP10463,2026-09-18,Chennai,Chennai-Ambattur,Carrier C,440,Clear,Low,Normal,2,2.5,On Time,3.8
+SHP10464,2026-09-25,Chennai,Chennai-Central,Carrier A,279,Clear,High,Normal,2,6.9,Delayed,1.9
+SHP10465,2026-10-12,Kochi,Kochi-City,Carrier B,110,Clear,Low,Normal,2,0.0,On Time,4.3
+SHP10466,2026-10-01,Coimbatore,CBE-Mettupalayam,Carrier A,25,Clear,Moderate,Normal,2,3.1,On Time,3.6
+SHP10467,2026-10-24,Coimbatore,CBE-Mettupalayam,Carrier B,68,Rain,Low,Normal,2,2.3,On Time,3.8
+SHP10468,2026-10-28,Chennai,Chennai-Central,Carrier C,169,Clear,Moderate,Normal,3,3.2,On Time,3.7
+SHP10469,2026-09-03,Hyderabad,HYD-Secunderabad,Carrier C,31,Rain,Moderate,Normal,2,8.2,Delayed,2.2
+SHP10470,2026-10-10,Coimbatore,CBE-Pollachi,Carrier C,315,Clear,Moderate,Sorting Backlog,3,8.4,Delayed,3.0
+SHP10471,2026-10-16,Hyderabad,HYD-Kukatpally,Carrier B,289,Heavy Rain,Low,Normal,2,9.8,Delayed,1.0
+SHP10472,2026-09-24,Kochi,Kochi-Aluva,Carrier B,152,Clear,Moderate,Sorting Backlog,1,9.1,Delayed,1.8
+SHP10473,2026-10-20,Chennai,Chennai-Central,Carrier B,285,Clear,Low,Normal,2,5.2,Delayed,2.8
+SHP10474,2026-10-02,Chennai,Chennai-Ambattur,Carrier C,330,Clear,Moderate,Staff Shortage,2,12.7,Delayed,1.0
+SHP10475,2026-10-17,Bengaluru,BLR-Whitefield,Carrier A,323,Rain,High,Staff Shortage,4,14.3,Delayed,1.0
+SHP10476,2026-09-22,Hyderabad,HYD-Gachibowli,Carrier C,168,Clear,Moderate,Normal,3,5.8,Delayed,2.8
+SHP10477,2026-09-23,Coimbatore,CBE-Pollachi,Carrier C,390,Rain,Moderate,Normal,4,4.5,Delayed,3.4
+SHP10478,2026-09-02,Coimbatore,CBE-Mettupalayam,Carrier B,410,Clear,Moderate,Normal,4,6.9,Delayed,1.3
+SHP10479,2026-09-27,Bengaluru,BLR-Yelahanka,Carrier A,228,Clear,Low,Staff Shortage,3,6.0,Delayed,2.4
+SHP10480,2026-10-12,Kochi,Kochi-Aluva,Carrier A,276,Clear,Moderate,Normal,2,1.5,On Time,3.5
+SHP10481,2026-09-02,Coimbatore,CBE-City,Carrier C,150,Clear,High,Normal,2,5.6,Delayed,3.7
+SHP10482,2026-09-26,Hyderabad,HYD-Gachibowli,Carrier A,442,Clear,Moderate,Normal,4,4.7,Delayed,3.5
+SHP10483,2026-09-17,Kochi,Kochi-City,Carrier C,360,Heavy Rain,Low,Sorting Backlog,3,12.0,Delayed,1.0
+SHP10484,2026-10-10,Coimbatore,CBE-City,Carrier B,34,Heavy Rain,High,Staff Shortage,1,6.1,Delayed,1.7
+SHP10485,2026-10-03,Hyderabad,HYD-Kukatpally,Carrier A,49,Heavy Rain,Moderate,Sorting Backlog,3,16.7,Delayed,1.0
+SHP10486,2026-09-09,Chennai,Chennai-Ambattur,Carrier C,279,Rain,High,Normal,1,9.8,Delayed,1.7
+SHP10487,2026-10-13,Chennai,Chennai-Tambaram,Carrier B,38,Clear,Moderate,Normal,2,0.0,On Time,3.7
+SHP10488,2026-10-24,Bengaluru,BLR-Electronic-City,Carrier B,145,Clear,Moderate,Normal,2,6.2,Delayed,2.0
+SHP10489,2026-10-18,Kochi,Kochi-Thrissur,Carrier B,431,Clear,Low,Normal,3,6.7,Delayed,1.7
+SHP10490,2026-10-09,Bengaluru,BLR-Yelahanka,Carrier A,322,Rain,Low,Normal,3,5.4,Delayed,3.1
+SHP10491,2026-09-29,Hyderabad,HYD-Gachibowli,Carrier C,378,Clear,High,Normal,2,3.2,On Time,3.3
+SHP10492,2026-10-12,Kochi,Kochi-City,Carrier A,225,Clear,Low,Normal,1,3.4,On Time,3.2
+SHP10493,2026-10-25,Bengaluru,BLR-Electronic-City,Carrier C,360,Clear,High,Normal,2,8.9,Delayed,1.6
+SHP10494,2026-09-26,Bengaluru,BLR-Yelahanka,Carrier C,26,Clear,Moderate,Sorting Backlog,3,9.1,Delayed,1.0
+SHP10495,2026-10-05,Chennai,Chennai-Tambaram,Carrier A,184,Rain,Low,Normal,2,3.3,On Time,2.7
+SHP10496,2026-10-20,Coimbatore,CBE-Mettupalayam,Carrier B,440,Rain,Low,Staff Shortage,2,11.3,Delayed,1.3
+SHP10497,2026-09-25,Bengaluru,BLR-Whitefield,Carrier B,371,Clear,Low,Normal,2,4.3,Delayed,3.8
+SHP10498,2026-09-24,Bengaluru,BLR-Electronic-City,Carrier A,424,Heavy Rain,High,Normal,2,11.8,Delayed,1.0
+SHP10499,2026-09-13,Hyderabad,HYD-Secunderabad,Carrier C,333,Clear,Moderate,Normal,2,1.7,On Time,4.1
+SHP10500,2026-10-30,Bengaluru,BLR-Yelahanka,Carrier A,235,Clear,Moderate,Normal,3,9.2,Delayed,2.0
+SHP10501,2026-10-28,Kochi,Kochi-City,Carrier A,407,Clear,Moderate,Normal,1,3.6,On Time,3.4
+SHP10502,2026-09-07,Bengaluru,BLR-Electronic-City,Carrier B,42,Clear,Low,Normal,3,3.7,On Time,3.1
+SHP10503,2026-10-27,Kochi,Kochi-City,Carrier B,74,Clear,Moderate,Normal,2,6.5,Delayed,2.3
+SHP10504,2026-10-06,Kochi,Kochi-Aluva,Carrier B,120,Heavy Rain,Low,Normal,2,4.3,Delayed,3.8
+SHP10505,2026-10-15,Chennai,Chennai-Central,Carrier B,243,Clear,High,Normal,2,5.1,Delayed,2.8
+SHP10506,2026-09-20,Bengaluru,BLR-Yelahanka,Carrier B,339,Rain,Moderate,Sorting Backlog,3,11.7,Delayed,1.0
+SHP10507,2026-09-01,Coimbatore,CBE-Pollachi,Carrier B,445,Clear,Moderate,Staff Shortage,4,8.2,Delayed,1.8
+SHP10508,2026-09-08,Bengaluru,BLR-Electronic-City,Carrier A,152,Clear,Moderate,Normal,4,4.3,Delayed,3.4
+SHP10509,2026-10-16,Chennai,Chennai-Central,Carrier A,13,Clear,Moderate,Normal,2,2.1,On Time,4.1
+SHP10510,2026-09-16,Chennai,Chennai-Central,Carrier A,292,Clear,High,Staff Shortage,2,9.0,Delayed,1.7
+SHP10511,2026-09-14,Kochi,Kochi-Aluva,Carrier A,392,Clear,Moderate,Staff Shortage,3,7.7,Delayed,1.5
+SHP10512,2026-09-12,Chennai,Chennai-Ambattur,Carrier B,54,Rain,Low,Normal,3,0.0,On Time,5.0
+SHP10513,2026-10-21,Kochi,Kochi-City,Carrier A,342,Clear,Moderate,Sorting Backlog,2,8.5,Delayed,1.6
+SHP10514,2026-09-23,Coimbatore,CBE-City,Carrier A,9,Clear,Low,Normal,3,0.2,On Time,4.2
+SHP10515,2026-09-15,Kochi,Kochi-City,Carrier A,408,Clear,Low,Sorting Backlog,2,6.5,Delayed,2.7
+SHP10516,2026-09-28,Bengaluru,BLR-Electronic-City,Carrier C,347,Clear,High,Sorting Backlog,2,15.9,Delayed,1.0
+SHP10517,2026-10-04,Kochi,Kochi-Aluva,Carrier C,130,Clear,Moderate,Normal,2,6.8,Delayed,1.4
+SHP10518,2026-09-02,Coimbatore,CBE-Pollachi,Carrier B,79,Clear,High,Normal,2,9.8,Delayed,1.0
+SHP10519,2026-10-02,Chennai,Chennai-Tambaram,Carrier C,169,Clear,Moderate,Sorting Backlog,2,4.8,Delayed,2.8
+SHP10520,2026-09-23,Chennai,Chennai-Ambattur,Carrier C,282,Clear,Moderate,Normal,2,2.6,On Time,4.0
+SHP10521,2026-09-22,Kochi,Kochi-Thrissur,Carrier B,446,Clear,Low,Normal,1,5.6,Delayed,2.2
+SHP10522,2026-10-21,Hyderabad,HYD-Secunderabad,Carrier A,328,Clear,Low,Sorting Backlog,1,6.9,Delayed,2.1
+SHP10523,2026-09-25,Kochi,Kochi-Thrissur,Carrier C,304,Clear,High,Normal,2,9.0,Delayed,1.0
+SHP10524,2026-10-28,Coimbatore,CBE-City,Carrier B,294,Clear,Moderate,Normal,3,4.8,Delayed,3.4
+SHP10525,2026-09-22,Kochi,Kochi-City,Carrier B,81,Rain,High,Normal,2,10.6,Delayed,1.7
+SHP10526,2026-10-28,Kochi,Kochi-City,Carrier C,302,Clear,Moderate,Normal,1,2.2,On Time,4.6
+SHP10527,2026-10-28,Kochi,Kochi-Aluva,Carrier B,141,Clear,Low,Normal,1,3.4,On Time,3.9
+SHP10528,2026-09-22,Bengaluru,BLR-Whitefield,Carrier B,110,Clear,Moderate,Normal,4,7.4,Delayed,2.4
+SHP10529,2026-10-19,Chennai,Chennai-Ambattur,Carrier C,99,Heavy Rain,Moderate,Normal,2,9.6,Delayed,1.0
+SHP10530,2026-10-22,Kochi,Kochi-Aluva,Carrier A,139,Clear,Low,Normal,2,2.3,On Time,3.9
+SHP10531,2026-10-12,Hyderabad,HYD-Kukatpally,Carrier B,72,Clear,High,Normal,1,5.4,Delayed,2.5
+SHP10532,2026-09-06,Bengaluru,BLR-Whitefield,Carrier B,151,Rain,Moderate,Normal,3,5.1,Delayed,3.3
+SHP10533,2026-09-15,Chennai,Chennai-Central,Carrier B,163,Clear,Low,Normal,2,1.9,On Time,2.7
+SHP10534,2026-10-24,Bengaluru,BLR-Whitefield,Carrier C,388,Clear,Moderate,Normal,2,4.2,Delayed,3.2
+SHP10535,2026-10-13,Bengaluru,BLR-Electronic-City,Carrier A,167,Clear,High,Normal,1,4.1,Delayed,3.1
+SHP10536,2026-10-30,Chennai,Chennai-Ambattur,Carrier B,445,Clear,Low,Normal,2,4.8,Delayed,3.5
+SHP10537,2026-10-07,Kochi,Kochi-Aluva,Carrier A,345,Heavy Rain,High,Normal,3,4.8,Delayed,3.7
+SHP10538,2026-10-03,Kochi,Kochi-Aluva,Carrier B,193,Rain,Low,Sorting Backlog,3,11.4,Delayed,1.0
+SHP10539,2026-09-08,Hyderabad,HYD-Gachibowli,Carrier B,419,Clear,High,Normal,3,5.3,Delayed,2.3
+SHP10540,2026-10-23,Coimbatore,CBE-Pollachi,Carrier C,343,Clear,Moderate,Normal,3,5.6,Delayed,2.8
+SHP10541,2026-10-30,Bengaluru,BLR-Electronic-City,Carrier A,99,Clear,Moderate,Normal,1,6.8,Delayed,3.1
+SHP10542,2026-10-14,Bengaluru,BLR-Whitefield,Carrier B,185,Clear,Moderate,Normal,2,0.3,On Time,4.5
+SHP10543,2026-10-14,Chennai,Chennai-Tambaram,Carrier A,292,Rain,High,Normal,3,9.7,Delayed,1.0
+SHP10544,2026-09-05,Bengaluru,BLR-Whitefield,Carrier C,326,Clear,Moderate,Normal,2,1.3,On Time,3.8
+SHP10545,2026-10-09,Kochi,Kochi-City,Carrier C,191,Clear,Moderate,Normal,4,2.0,On Time,4.0
+SHP10546,2026-09-04,Kochi,Kochi-City,Carrier C,376,Rain,Low,Normal,2,11.9,Delayed,1.0
+SHP10547,2026-09-06,Hyderabad,HYD-Gachibowli,Carrier C,142,Clear,High,Normal,2,3.6,On Time,3.0
+SHP10548,2026-10-15,Chennai,Chennai-Tambaram,Carrier B,134,Rain,Moderate,Normal,3,4.5,Delayed,2.7
+SHP10549,2026-10-02,Kochi,Kochi-City,Carrier A,198,Clear,High,Normal,3,2.8,On Time,3.1
+SHP10550,2026-10-22,Kochi,Kochi-City,Carrier A,320,Heavy Rain,Low,Normal,3,9.6,Delayed,1.8
+SHP10551,2026-09-30,Kochi,Kochi-Aluva,Carrier B,277,Clear,Moderate,Normal,1,1.7,On Time,3.6
+SHP10552,2026-10-17,Chennai,Chennai-Tambaram,Carrier C,356,Clear,Moderate,Normal,3,4.3,Delayed,2.9
+SHP10553,2026-10-05,Kochi,Kochi-Thrissur,Carrier C,148,Clear,Moderate,Normal,2,5.1,Delayed,2.6
+SHP10554,2026-10-25,Kochi,Kochi-Aluva,Carrier A,20,Clear,Moderate,Normal,2,4.5,Delayed,2.2
+SHP10555,2026-10-10,Hyderabad,HYD-Secunderabad,Carrier C,306,Rain,Low,Normal,4,5.5,Delayed,2.2
+SHP10556,2026-10-22,Kochi,Kochi-Thrissur,Carrier B,427,Rain,Moderate,Normal,3,6.8,Delayed,2.8
+SHP10557,2026-09-16,Chennai,Chennai-Tambaram,Carrier B,249,Clear,Moderate,Normal,1,5.8,Delayed,2.0
+SHP10558,2026-09-13,Kochi,Kochi-Aluva,Carrier A,419,Clear,Low,Normal,3,3.7,On Time,2.8
+SHP10559,2026-10-20,Kochi,Kochi-Aluva,Carrier A,111,Clear,Moderate,Normal,1,5.0,Delayed,2.2
+SHP10560,2026-10-30,Kochi,Kochi-Aluva,Carrier B,92,Clear,Moderate,Sorting Backlog,1,10.8,Delayed,1.0
+SHP10561,2026-10-12,Hyderabad,HYD-Kukatpally,Carrier B,133,Clear,Low,Normal,2,7.8,Delayed,2.8
+SHP10562,2026-09-30,Hyderabad,HYD-Secunderabad,Carrier A,399,Rain,High,Normal,4,10.2,Delayed,1.0
+SHP10563,2026-09-19,Hyderabad,HYD-Secunderabad,Carrier B,379,Clear,High,Normal,1,7.8,Delayed,1.9
+SHP10564,2026-09-17,Bengaluru,BLR-Yelahanka,Carrier C,345,Clear,Moderate,Normal,3,5.9,Delayed,2.1
+SHP10565,2026-10-26,Chennai,Chennai-Central,Carrier C,8,Clear,Low,Normal,1,0.0,On Time,4.6
+SHP10566,2026-09-19,Kochi,Kochi-Thrissur,Carrier C,331,Rain,Moderate,Normal,3,4.6,Delayed,3.6
+SHP10567,2026-09-28,Bengaluru,BLR-Whitefield,Carrier A,414,Rain,Moderate,Normal,2,11.6,Delayed,1.0
+SHP10568,2026-10-28,Coimbatore,CBE-Mettupalayam,Carrier A,371,Rain,Moderate,Sorting Backlog,3,13.6,Delayed,1.0
+SHP10569,2026-10-25,Kochi,Kochi-Thrissur,Carrier B,310,Clear,Moderate,Normal,2,5.6,Delayed,3.3
+SHP10570,2026-09-26,Kochi,Kochi-Aluva,Carrier B,400,Clear,Moderate,Sorting Backlog,3,4.8,Delayed,2.9
+SHP10571,2026-10-07,Kochi,Kochi-City,Carrier A,99,Rain,Moderate,Normal,4,1.6,On Time,4.0
+SHP10572,2026-09-26,Kochi,Kochi-Aluva,Carrier A,213,Clear,Moderate,Normal,3,0.9,On Time,5.0
+SHP10573,2026-10-23,Kochi,Kochi-City,Carrier A,229,Clear,Moderate,Normal,2,5.2,Delayed,2.8
+SHP10574,2026-09-23,Chennai,Chennai-Ambattur,Carrier A,352,Rain,High,Normal,4,7.7,Delayed,2.6
+SHP10575,2026-09-09,Bengaluru,BLR-Yelahanka,Carrier A,325,Rain,Moderate,Normal,1,6.4,Delayed,3.4
+SHP10576,2026-09-12,Coimbatore,CBE-City,Carrier A,51,Clear,Moderate,Normal,3,8.6,Delayed,1.5
+SHP10577,2026-10-23,Hyderabad,HYD-Secunderabad,Carrier A,185,Rain,High,Normal,4,11.8,Delayed,1.0
+SHP10578,2026-09-01,Bengaluru,BLR-Electronic-City,Carrier B,110,Clear,Moderate,Normal,1,6.8,Delayed,2.7
+SHP10579,2026-10-28,Bengaluru,BLR-Electronic-City,Carrier B,203,Clear,Moderate,Normal,2,6.5,Delayed,2.7
+SHP10580,2026-10-28,Bengaluru,BLR-Electronic-City,Carrier B,390,Clear,Moderate,Sorting Backlog,2,8.9,Delayed,1.9
+SHP10581,2026-09-01,Chennai,Chennai-Ambattur,Carrier A,110,Rain,Moderate,Normal,2,7.3,Delayed,1.4
+SHP10582,2026-10-17,Bengaluru,BLR-Yelahanka,Carrier A,284,Rain,High,Staff Shortage,3,9.0,Delayed,1.0
+SHP10583,2026-10-04,Chennai,Chennai-Ambattur,Carrier B,264,Rain,Moderate,Staff Shortage,2,13.9,Delayed,1.0
+SHP10584,2026-10-02,Bengaluru,BLR-Yelahanka,Carrier B,112,Clear,High,Staff Shortage,2,13.1,Delayed,1.0
+SHP10585,2026-10-24,Chennai,Chennai-Ambattur,Carrier B,23,Rain,Low,Normal,2,6.3,Delayed,1.8
+SHP10586,2026-10-18,Bengaluru,BLR-Electronic-City,Carrier A,414,Rain,Low,Normal,2,1.4,On Time,4.9
+SHP10587,2026-09-25,Bengaluru,BLR-Electronic-City,Carrier C,300,Clear,Moderate,Sorting Backlog,1,10.2,Delayed,1.4
+SHP10588,2026-10-10,Coimbatore,CBE-Pollachi,Carrier A,310,Rain,Low,Normal,4,2.2,On Time,4.4
+SHP10589,2026-10-15,Hyderabad,HYD-Secunderabad,Carrier B,175,Rain,Low,Normal,1,3.3,On Time,3.0
+SHP10590,2026-10-23,Kochi,Kochi-Thrissur,Carrier B,335,Clear,Moderate,Normal,4,7.6,Delayed,2.0
+SHP10591,2026-09-01,Hyderabad,HYD-Kukatpally,Carrier B,199,Clear,Low,Normal,2,0.0,On Time,4.7
+SHP10592,2026-09-16,Bengaluru,BLR-Yelahanka,Carrier A,16,Clear,Low,Normal,2,0.4,On Time,4.6
+SHP10593,2026-10-09,Coimbatore,CBE-City,Carrier B,199,Clear,High,Normal,3,8.6,Delayed,1.7
+SHP10594,2026-09-05,Hyderabad,HYD-Secunderabad,Carrier C,287,Clear,Low,Staff Shortage,2,10.5,Delayed,1.0
+SHP10595,2026-09-22,Bengaluru,BLR-Electronic-City,Carrier A,373,Rain,Moderate,Normal,2,4.8,Delayed,3.0
+SHP10596,2026-09-29,Kochi,Kochi-Thrissur,Carrier A,186,Clear,Moderate,Sorting Backlog,1,8.0,Delayed,2.3
+SHP10597,2026-10-25,Bengaluru,BLR-Electronic-City,Carrier A,309,Clear,High,Normal,2,11.0,Delayed,1.0
+SHP10598,2026-09-03,Chennai,Chennai-Tambaram,Carrier C,148,Clear,Low,Normal,2,4.0,On Time,4.0
+SHP10599,2026-09-12,Chennai,Chennai-Ambattur,Carrier A,390,Clear,High,Normal,1,11.2,Delayed,1.2
+SHP10600,2026-09-26,Bengaluru,BLR-Whitefield,Carrier C,320,Clear,Moderate,Normal,2,7.7,Delayed,1.4

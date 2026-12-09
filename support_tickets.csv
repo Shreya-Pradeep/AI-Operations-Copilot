@@ -1,0 +1,221 @@
+ticket_id,shipment_id,created_date,hub,issue_category,customer_message,priority,resolution_status
+TKT20001,SHP10410,2026-10-30,Bengaluru,Late delivery,The delivery was delayed without any clear explanation.,Medium,Open
+TKT20002,SHP10077,2026-09-18,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20003,SHP10570,2026-10-02,Kochi,Damaged package,The parcel arrived with damaged outer packaging.,Low,Open
+TKT20004,SHP10545,2026-10-15,Kochi,Tracking issue,I cannot see the latest location of my shipment.,Low,Escalated
+TKT20005,SHP10450,2026-10-22,Chennai,Late delivery,The delivery was delayed without any clear explanation.,Medium,Escalated
+TKT20006,SHP10334,2026-10-06,Kochi,Late delivery,My package has not arrived by the promised date.,Medium,Escalated
+TKT20007,SHP10307,2026-10-05,Chennai,Late delivery,The delivery was delayed without any clear explanation.,High,Escalated
+TKT20008,SHP10510,2026-09-22,Chennai,Damaged package,The parcel arrived with damaged outer packaging.,High,Resolved
+TKT20009,SHP10271,2026-09-29,Kochi,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20010,SHP10587,2026-10-01,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Open
+TKT20011,SHP10066,2026-10-24,Coimbatore,Late delivery,My package has not arrived by the promised date.,High,Resolved
+TKT20012,SHP10343,2026-11-01,Kochi,Tracking issue,The tracking page has shown the same status for two days.,High,Resolved
+TKT20013,SHP10317,2026-09-26,Chennai,Late delivery,The delivery was delayed without any clear explanation.,Low,Escalated
+TKT20014,SHP10495,2026-10-08,Chennai,Damaged package,The item was damaged when I received it.,Medium,Resolved
+TKT20015,SHP10569,2026-10-26,Kochi,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20016,SHP10349,2026-10-23,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,Low,Open
+TKT20017,SHP10329,2026-09-30,Chennai,Tracking issue,I cannot see the latest location of my shipment.,Medium,Open
+TKT20018,SHP10400,2026-09-12,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20019,SHP10550,2026-10-24,Kochi,Tracking issue,The tracking status looks incorrect.,High,Resolved
+TKT20020,SHP10300,2026-09-17,Bengaluru,Missing item,My order seems to be incomplete.,Medium,Resolved
+TKT20021,SHP10148,2026-09-13,Chennai,Damaged package,The box appears to have been mishandled during transit.,High,Resolved
+TKT20022,SHP10492,2026-10-16,Kochi,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20023,SHP10320,2026-10-24,Chennai,Late delivery,Tracking has not updated and the delivery is late.,Low,Resolved
+TKT20024,SHP10352,2026-10-08,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Escalated
+TKT20025,SHP10389,2026-09-19,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20026,SHP10144,2026-10-17,Coimbatore,Tracking issue,I cannot see the latest location of my shipment.,High,Escalated
+TKT20027,SHP10400,2026-09-12,Kochi,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20028,SHP10399,2026-10-28,Kochi,Late delivery,Tracking has not updated and the delivery is late.,Low,Open
+TKT20029,SHP10497,2026-09-29,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Low,Resolved
+TKT20030,SHP10321,2026-10-12,Kochi,Late delivery,My package has not arrived by the promised date.,Medium,Open
+TKT20031,SHP10192,2026-09-28,Bengaluru,Tracking issue,I cannot see the latest location of my shipment.,Medium,Open
+TKT20032,SHP10600,2026-10-02,Bengaluru,Late delivery,The delivery was delayed without any clear explanation.,Low,Escalated
+TKT20033,SHP10585,2026-10-28,Chennai,Missing item,One item is missing from my order.,Low,Resolved
+TKT20034,SHP10229,2026-10-24,Hyderabad,Tracking issue,The tracking status looks incorrect.,Low,Escalated
+TKT20035,SHP10104,2026-11-02,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20036,SHP10031,2026-09-13,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Escalated
+TKT20037,SHP10158,2026-10-17,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20038,SHP10101,2026-09-18,Kochi,Tracking issue,The tracking status looks incorrect.,Low,Resolved
+TKT20039,SHP10092,2026-10-19,Hyderabad,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20040,SHP10435,2026-10-25,Kochi,Late delivery,My package has not arrived by the promised date.,Low,Resolved
+TKT20041,SHP10574,2026-09-25,Chennai,Late delivery,The delivery was delayed without any clear explanation.,High,Resolved
+TKT20042,SHP10030,2026-10-09,Chennai,Late delivery,Tracking has not updated and the delivery is late.,High,Open
+TKT20043,SHP10269,2026-10-01,Kochi,Tracking issue,The tracking page has shown the same status for two days.,Medium,Resolved
+TKT20044,SHP10480,2026-10-18,Kochi,Damaged package,The item was damaged when I received it.,Medium,Resolved
+TKT20045,SHP10436,2026-09-21,Chennai,Damaged package,The box appears to have been mishandled during transit.,Medium,Resolved
+TKT20046,SHP10591,2026-09-04,Hyderabad,Tracking issue,I cannot see the latest location of my shipment.,Medium,Resolved
+TKT20047,SHP10468,2026-10-30,Chennai,Damaged package,The item was damaged when I received it.,Medium,Resolved
+TKT20048,SHP10073,2026-10-19,Chennai,Damaged package,The box appears to have been mishandled during transit.,Medium,Resolved
+TKT20049,SHP10253,2026-10-23,Chennai,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20050,SHP10211,2026-09-11,Coimbatore,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20051,SHP10273,2026-10-07,Kochi,Missing item,One item is missing from my order.,Medium,Resolved
+TKT20052,SHP10409,2026-09-24,Bengaluru,Missing item,One item is missing from my order.,Low,Resolved
+TKT20053,SHP10099,2026-09-17,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20054,SHP10503,2026-11-01,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20055,SHP10339,2026-11-01,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Open
+TKT20056,SHP10169,2026-09-06,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20057,SHP10472,2026-09-29,Kochi,Tracking issue,I cannot see the latest location of my shipment.,Low,Resolved
+TKT20058,SHP10203,2026-10-22,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,High,Escalated
+TKT20059,SHP10013,2026-09-16,Kochi,Late delivery,Tracking has not updated and the delivery is late.,High,Escalated
+TKT20060,SHP10073,2026-10-15,Chennai,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20061,SHP10124,2026-09-28,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,Medium,Open
+TKT20062,SHP10442,2026-10-25,Hyderabad,Tracking issue,I cannot see the latest location of my shipment.,High,Open
+TKT20063,SHP10165,2026-10-10,Bengaluru,Late delivery,The delivery was delayed without any clear explanation.,High,Open
+TKT20064,SHP10516,2026-09-29,Bengaluru,Tracking issue,The tracking status looks incorrect.,Medium,Escalated
+TKT20065,SHP10074,2026-09-09,Hyderabad,Late delivery,The delivery was delayed without any clear explanation.,High,Escalated
+TKT20066,SHP10265,2026-11-04,Coimbatore,Late delivery,My package has not arrived by the promised date.,Medium,Open
+TKT20067,SHP10568,2026-11-02,Coimbatore,Tracking issue,The tracking status looks incorrect.,Low,Resolved
+TKT20068,SHP10431,2026-10-20,Kochi,Tracking issue,I cannot see the latest location of my shipment.,Low,Open
+TKT20069,SHP10498,2026-09-29,Bengaluru,Damaged package,The parcel arrived with damaged outer packaging.,Medium,Resolved
+TKT20070,SHP10038,2026-11-03,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,High,Resolved
+TKT20071,SHP10158,2026-10-15,Bengaluru,Tracking issue,The tracking status looks incorrect.,Medium,Resolved
+TKT20072,SHP10449,2026-10-01,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,High,Resolved
+TKT20073,SHP10413,2026-10-01,Hyderabad,Missing item,One item is missing from my order.,Medium,Resolved
+TKT20074,SHP10561,2026-10-16,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,High,Resolved
+TKT20075,SHP10178,2026-09-17,Hyderabad,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20076,SHP10148,2026-09-13,Chennai,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20077,SHP10088,2026-10-30,Bengaluru,Missing item,One item is missing from my order.,Medium,Resolved
+TKT20078,SHP10539,2026-09-13,Hyderabad,Tracking issue,I cannot see the latest location of my shipment.,Low,Open
+TKT20079,SHP10415,2026-10-09,Kochi,Late delivery,The delivery was delayed without any clear explanation.,High,Resolved
+TKT20080,SHP10558,2026-09-17,Kochi,Missing item,My order seems to be incomplete.,Low,Escalated
+TKT20081,SHP10112,2026-09-30,Coimbatore,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20082,SHP10331,2026-09-26,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20083,SHP10115,2026-11-05,Hyderabad,Late delivery,My package has not arrived by the promised date.,Low,Open
+TKT20084,SHP10147,2026-09-14,Kochi,Missing item,The package arrived but an item was not included.,Low,Escalated
+TKT20085,SHP10504,2026-10-10,Kochi,Late delivery,The delivery was delayed without any clear explanation.,High,Resolved
+TKT20086,SHP10166,2026-10-18,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Open
+TKT20087,SHP10379,2026-09-29,Bengaluru,Damaged package,The box appears to have been mishandled during transit.,Medium,Resolved
+TKT20088,SHP10337,2026-10-08,Kochi,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20089,SHP10566,2026-09-21,Kochi,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20090,SHP10203,2026-10-27,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20091,SHP10126,2026-09-15,Chennai,Damaged package,The parcel arrived with damaged outer packaging.,Low,Open
+TKT20092,SHP10123,2026-09-04,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20093,SHP10023,2026-09-30,Chennai,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20094,SHP10216,2026-09-21,Bengaluru,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20095,SHP10257,2026-10-14,Kochi,Tracking issue,I cannot see the latest location of my shipment.,High,Resolved
+TKT20096,SHP10300,2026-09-21,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20097,SHP10260,2026-10-23,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Low,Escalated
+TKT20098,SHP10023,2026-09-27,Chennai,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20099,SHP10513,2026-10-26,Kochi,Tracking issue,The tracking status looks incorrect.,Low,Resolved
+TKT20100,SHP10189,2026-09-06,Coimbatore,Missing item,One item is missing from my order.,Low,Resolved
+TKT20101,SHP10176,2026-09-14,Kochi,Damaged package,The parcel arrived with damaged outer packaging.,Medium,Resolved
+TKT20102,SHP10171,2026-09-28,Hyderabad,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20103,SHP10267,2026-09-06,Chennai,Tracking issue,The tracking status looks incorrect.,Medium,Open
+TKT20104,SHP10147,2026-09-15,Kochi,Missing item,The package arrived but an item was not included.,Medium,Open
+TKT20105,SHP10044,2026-10-22,Chennai,Late delivery,Tracking has not updated and the delivery is late.,High,Resolved
+TKT20106,SHP10423,2026-09-26,Chennai,Late delivery,My package has not arrived by the promised date.,Low,Escalated
+TKT20107,SHP10112,2026-09-29,Coimbatore,Late delivery,Tracking has not updated and the delivery is late.,Low,Resolved
+TKT20108,SHP10589,2026-10-17,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20109,SHP10248,2026-10-05,Coimbatore,Missing item,One item is missing from my order.,High,Open
+TKT20110,SHP10470,2026-10-16,Coimbatore,Damaged package,The item was damaged when I received it.,Low,Resolved
+TKT20111,SHP10097,2026-10-05,Bengaluru,Tracking issue,The tracking page has shown the same status for two days.,Medium,Resolved
+TKT20112,SHP10121,2026-09-17,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,High,Resolved
+TKT20113,SHP10566,2026-09-20,Kochi,Tracking issue,The tracking page has shown the same status for two days.,Low,Open
+TKT20114,SHP10503,2026-10-29,Kochi,Missing item,My order seems to be incomplete.,Medium,Resolved
+TKT20115,SHP10042,2026-09-18,Kochi,Late delivery,My package has not arrived by the promised date.,Low,Resolved
+TKT20116,SHP10106,2026-09-23,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20117,SHP10408,2026-10-23,Hyderabad,Tracking issue,The tracking status looks incorrect.,Medium,Resolved
+TKT20118,SHP10203,2026-10-26,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,Low,Resolved
+TKT20119,SHP10521,2026-09-23,Kochi,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20120,SHP10490,2026-10-10,Bengaluru,Missing item,One item is missing from my order.,Medium,Resolved
+TKT20121,SHP10387,2026-10-26,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Medium,Escalated
+TKT20122,SHP10421,2026-09-28,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20123,SHP10472,2026-09-29,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20124,SHP10268,2026-09-03,Kochi,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20125,SHP10184,2026-10-04,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Low,Escalated
+TKT20126,SHP10427,2026-10-21,Chennai,Missing item,One item is missing from my order.,Medium,Resolved
+TKT20127,SHP10265,2026-11-01,Coimbatore,Damaged package,The parcel arrived with damaged outer packaging.,Medium,Resolved
+TKT20128,SHP10208,2026-10-18,Kochi,Damaged package,The parcel arrived with damaged outer packaging.,Low,Open
+TKT20129,SHP10517,2026-10-06,Kochi,Damaged package,The parcel arrived with damaged outer packaging.,Low,Escalated
+TKT20130,SHP10445,2026-11-01,Hyderabad,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20131,SHP10338,2026-09-08,Kochi,Tracking issue,The tracking status looks incorrect.,Medium,Resolved
+TKT20132,SHP10495,2026-10-11,Chennai,Late delivery,The delivery was delayed without any clear explanation.,Medium,Escalated
+TKT20133,SHP10160,2026-09-25,Coimbatore,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20134,SHP10576,2026-09-17,Coimbatore,Missing item,One item is missing from my order.,Low,Resolved
+TKT20135,SHP10033,2026-09-24,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Escalated
+TKT20136,SHP10039,2026-10-17,Kochi,Late delivery,My package has not arrived by the promised date.,Medium,Escalated
+TKT20137,SHP10197,2026-10-05,Bengaluru,Damaged package,The item was damaged when I received it.,Medium,Open
+TKT20138,SHP10566,2026-09-24,Kochi,Tracking issue,The tracking page has shown the same status for two days.,Medium,Resolved
+TKT20139,SHP10317,2026-09-21,Chennai,Tracking issue,The tracking status looks incorrect.,Low,Resolved
+TKT20140,SHP10258,2026-09-04,Kochi,Tracking issue,The tracking page has shown the same status for two days.,High,Resolved
+TKT20141,SHP10059,2026-09-29,Hyderabad,Tracking issue,The tracking page has shown the same status for two days.,Medium,Resolved
+TKT20142,SHP10254,2026-11-02,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20143,SHP10089,2026-10-04,Chennai,Late delivery,Tracking has not updated and the delivery is late.,High,Resolved
+TKT20144,SHP10333,2026-09-28,Chennai,Tracking issue,The tracking status looks incorrect.,High,Resolved
+TKT20145,SHP10420,2026-09-28,Chennai,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20146,SHP10488,2026-10-28,Bengaluru,Missing item,My order seems to be incomplete.,Medium,Resolved
+TKT20147,SHP10542,2026-10-17,Bengaluru,Tracking issue,The tracking status looks incorrect.,Medium,Resolved
+TKT20148,SHP10449,2026-10-03,Hyderabad,Late delivery,My package has not arrived by the promised date.,Low,Escalated
+TKT20149,SHP10143,2026-10-31,Kochi,Late delivery,The delivery was delayed without any clear explanation.,High,Escalated
+TKT20150,SHP10481,2026-09-03,Coimbatore,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20151,SHP10104,2026-10-31,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20152,SHP10223,2026-10-14,Chennai,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20153,SHP10165,2026-10-13,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Low,Resolved
+TKT20154,SHP10306,2026-09-17,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Escalated
+TKT20155,SHP10550,2026-10-25,Kochi,Late delivery,My package has not arrived by the promised date.,High,Resolved
+TKT20156,SHP10086,2026-10-13,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Escalated
+TKT20157,SHP10469,2026-09-06,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Low,Resolved
+TKT20158,SHP10056,2026-10-12,Hyderabad,Damaged package,The item was damaged when I received it.,Medium,Open
+TKT20159,SHP10492,2026-10-14,Kochi,Late delivery,My package has not arrived by the promised date.,Low,Resolved
+TKT20160,SHP10164,2026-10-09,Kochi,Late delivery,Tracking has not updated and the delivery is late.,Low,Resolved
+TKT20161,SHP10470,2026-10-12,Coimbatore,Missing item,The package arrived but an item was not included.,Medium,Open
+TKT20162,SHP10456,2026-10-06,Coimbatore,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20163,SHP10288,2026-10-29,Bengaluru,Tracking issue,The tracking page has shown the same status for two days.,Medium,Resolved
+TKT20164,SHP10438,2026-09-29,Coimbatore,Damaged package,The parcel arrived with damaged outer packaging.,Medium,Resolved
+TKT20165,SHP10503,2026-11-01,Kochi,Tracking issue,The tracking status looks incorrect.,Medium,Resolved
+TKT20166,SHP10138,2026-10-07,Hyderabad,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20167,SHP10519,2026-10-05,Chennai,Late delivery,Tracking has not updated and the delivery is late.,High,Open
+TKT20168,SHP10381,2026-09-29,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20169,SHP10070,2026-10-18,Hyderabad,Tracking issue,The tracking status looks incorrect.,Medium,Open
+TKT20170,SHP10024,2026-10-16,Kochi,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20171,SHP10348,2026-09-05,Bengaluru,Tracking issue,The tracking status looks incorrect.,Low,Open
+TKT20172,SHP10402,2026-09-08,Hyderabad,Late delivery,The delivery was delayed without any clear explanation.,Medium,Escalated
+TKT20173,SHP10445,2026-11-01,Hyderabad,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20174,SHP10566,2026-09-25,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Low,Resolved
+TKT20175,SHP10025,2026-10-04,Kochi,Late delivery,Tracking has not updated and the delivery is late.,High,Open
+TKT20176,SHP10175,2026-10-02,Chennai,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20177,SHP10318,2026-10-07,Chennai,Late delivery,The delivery was delayed without any clear explanation.,Low,Resolved
+TKT20178,SHP10256,2026-09-14,Kochi,Tracking issue,The tracking status looks incorrect.,High,Open
+TKT20179,SHP10298,2026-09-15,Hyderabad,Damaged package,The box appears to have been mishandled during transit.,Medium,Resolved
+TKT20180,SHP10368,2026-09-25,Chennai,Late delivery,The delivery was delayed without any clear explanation.,Low,Open
+TKT20181,SHP10592,2026-09-20,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Escalated
+TKT20182,SHP10202,2026-11-02,Coimbatore,Late delivery,The delivery was delayed without any clear explanation.,Medium,Resolved
+TKT20183,SHP10064,2026-09-10,Hyderabad,Late delivery,The delivery was delayed without any clear explanation.,Medium,Escalated
+TKT20184,SHP10221,2026-10-02,Chennai,Damaged package,The item was damaged when I received it.,Medium,Open
+TKT20185,SHP10166,2026-10-19,Bengaluru,Tracking issue,The tracking page has shown the same status for two days.,Medium,Resolved
+TKT20186,SHP10205,2026-10-01,Hyderabad,Tracking issue,I cannot see the latest location of my shipment.,Medium,Resolved
+TKT20187,SHP10241,2026-10-15,Chennai,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20188,SHP10381,2026-09-29,Hyderabad,Missing item,My order seems to be incomplete.,Medium,Resolved
+TKT20189,SHP10307,2026-10-04,Chennai,Tracking issue,The tracking status looks incorrect.,Low,Escalated
+TKT20190,SHP10600,2026-09-30,Bengaluru,Late delivery,The delivery was delayed without any clear explanation.,High,Resolved
+TKT20191,SHP10139,2026-10-30,Kochi,Late delivery,The delivery was delayed without any clear explanation.,Low,Open
+TKT20192,SHP10413,2026-10-05,Hyderabad,Late delivery,The delivery was delayed without any clear explanation.,Medium,Open
+TKT20193,SHP10396,2026-09-27,Hyderabad,Missing item,My order seems to be incomplete.,High,Resolved
+TKT20194,SHP10481,2026-09-06,Coimbatore,Late delivery,My package has not arrived by the promised date.,Medium,Escalated
+TKT20195,SHP10591,2026-09-04,Hyderabad,Late delivery,The delivery was delayed without any clear explanation.,Medium,Escalated
+TKT20196,SHP10464,2026-09-27,Chennai,Late delivery,Tracking has not updated and the delivery is late.,High,Open
+TKT20197,SHP10497,2026-09-30,Bengaluru,Tracking issue,I cannot see the latest location of my shipment.,High,Resolved
+TKT20198,SHP10403,2026-09-21,Chennai,Late delivery,The delivery was delayed without any clear explanation.,Low,Resolved
+TKT20199,SHP10550,2026-10-24,Kochi,Tracking issue,The tracking status looks incorrect.,High,Open
+TKT20200,SHP10190,2026-10-05,Kochi,Tracking issue,The tracking status looks incorrect.,Medium,Resolved
+TKT20201,SHP10133,2026-10-27,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Medium,Escalated
+TKT20202,SHP10293,2026-09-08,Bengaluru,Missing item,One item is missing from my order.,Low,Escalated
+TKT20203,SHP10299,2026-10-19,Kochi,Missing item,One item is missing from my order.,Medium,Open
+TKT20204,SHP10589,2026-10-20,Hyderabad,Damaged package,The parcel arrived with damaged outer packaging.,Medium,Resolved
+TKT20205,SHP10544,2026-09-07,Bengaluru,Late delivery,My package has not arrived by the promised date.,Medium,Resolved
+TKT20206,SHP10438,2026-09-29,Coimbatore,Damaged package,The item was damaged when I received it.,Low,Resolved
+TKT20207,SHP10514,2026-09-25,Coimbatore,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20208,SHP10249,2026-09-25,Chennai,Damaged package,The item was damaged when I received it.,Medium,Resolved
+TKT20209,SHP10273,2026-10-03,Kochi,Missing item,My order seems to be incomplete.,Medium,Resolved
+TKT20210,SHP10514,2026-09-26,Coimbatore,Damaged package,The item was damaged when I received it.,High,Resolved
+TKT20211,SHP10236,2026-09-29,Chennai,Damaged package,The item was damaged when I received it.,Medium,Resolved
+TKT20212,SHP10021,2026-10-26,Chennai,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20213,SHP10162,2026-10-10,Chennai,Tracking issue,The tracking page has shown the same status for two days.,Medium,Resolved
+TKT20214,SHP10466,2026-10-02,Coimbatore,Late delivery,My package has not arrived by the promised date.,High,Escalated
+TKT20215,SHP10082,2026-09-10,Coimbatore,Late delivery,Tracking has not updated and the delivery is late.,Medium,Open
+TKT20216,SHP10449,2026-10-01,Hyderabad,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20217,SHP10062,2026-10-23,Bengaluru,Tracking issue,The tracking page has shown the same status for two days.,High,Open
+TKT20218,SHP10595,2026-09-26,Bengaluru,Late delivery,The delivery was delayed without any clear explanation.,High,Resolved
+TKT20219,SHP10136,2026-10-06,Bengaluru,Late delivery,Tracking has not updated and the delivery is late.,Medium,Resolved
+TKT20220,SHP10180,2026-10-15,Hyderabad,Late delivery,My package has not arrived by the promised date.,High,Open
